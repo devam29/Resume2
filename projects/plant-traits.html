@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better Maps of Plant Functional Traits | Dev Shree Saini</title>
+    <meta name="description" content="ETH Zurich Semester Project 2: extending planttraits.earth with CNN, Multi-Task Learning, and Mixture-of-Experts models for 37 plant traits at 1 km and 22 km.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text x='0' y='20' font-size='20'>🛰️</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/project.css?v=20261215">
+</head>
+<body>
+    <nav class="pnav">
+        <div class="pnav-inner">
+            <a href="../index.html#projects" class="pnav-back"><i class="fas fa-arrow-left"></i> Dev Shree Saini</a>
+            <div class="pnav-links">
+                <span class="pnav-anchors">
+                    <a href="#overview">Overview</a> &nbsp;&middot;&nbsp;
+                    <a href="#findings">Takeaways</a> &nbsp;&middot;&nbsp;
+                    <a href="#method">Method</a> &nbsp;&middot;&nbsp;
+                    <a href="#caveats">Caveats</a>
+                </span>
+                <button type="button" class="ptheme-btn" id="ptheme-toggle"><i class="fas fa-sun"></i><span>Light</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pwrap">
+        <header class="phero">
+            <div class="peyebrow">ETH Zurich &middot; Semester Project 2 &middot; planttraits.earth v2</div>
+            <h1>Better Maps of Plant Functional Traits</h1>
+            <p class="phero-sub">Extending the planttraits.earth framework with CNN, Multi-Task Learning, and Mixture-of-Experts models to map 37 plant functional traits globally at 1 km and 22 km resolutions.</p>
+            <div class="phero-meta">
+                <span>ETH Zurich &middot; Earth Observation &amp; Biodiversity Modelling</span>
+                <span class="phero-logos">
+                    <img src="../eth.png" alt="ETH Zurich" class="phero-logo" width="60" height="30">
+                </span>
+            </div>
+            <div class="pactions">
+                <a href="https://planttraits.earth" target="_blank" rel="noopener" class="pbtn pbtn-primary"><i class="fas fa-external-link-alt"></i> Visit planttraits.earth</a>
+                <a href="index.html" class="pbtn"><i class="fas fa-folder-open"></i> All Projects</a>
+            </div>
+        </header>
+
+        <section class="kpi-strip" aria-label="Key metrics">
+            <div class="kpi-card">
+                <div class="kpi-val">37 traits</div>
+                <div class="kpi-label">Jointly predicted</div>
+                <div class="kpi-note">Multi-trait ecological targets from GBIF &amp; sPlot</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-val">150 ch.</div>
+                <div class="kpi-label">EO &amp; climate predictors</div>
+                <div class="kpi-note">Multi-source Earth observation and environmental layers</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-val">1 &amp; 22 km</div>
+                <div class="kpi-label">Global map resolutions</div>
+                <div class="kpi-note">Generated and evaluated globally across biomes</div>
+            </div>
+        </section>
+
+        <section class="psec" id="overview">
+            <p class="psec-kicker">01 &middot; Overview</p>
+            <h2>Scaling sparse field biodiversity records to global maps</h2>
+            <div class="tldr-box">
+                <p>Plant functional traits (such as leaf mass per area, height, and wood density) are key inputs for global ecosystem and carbon-cycle models, but ground measurements are sparse and heavily concentrated in Europe and North America.</p>
+                <p>Building on the <code>planttraits.earth</code> framework, I trained and compared CNN, Multi-Task Learning (MTL), and Mixture-of-Experts (MoE) architectures that combine 150-channel Earth observation and climate features with GBIF and sPlot observations to predict 37 traits simultaneously at 1 km and 22 km resolutions.</p>
+                <div class="pipeline-line">Pipeline: 150-ch EO Predictors + GBIF / sPlot &rarr; CNN / MTL / MoE Models &rarr; 37 Plant Functional Traits (1 km &amp; 22 km Global Maps)</div>
+            </div>
+        </section>
+
+        <section class="psec" id="findings">
+            <p class="psec-kicker">02 &middot; Key Takeaways</p>
+            <h2>What multi-task architectures added</h2>
+            <div class="finding-list">
+                <div class="finding-card">
+                    <div class="finding-head"><span class="finding-idx">01</span><h3>Shared representations across 37 correlated traits</h3></div>
+                    <p>Because plant traits co-vary ecologically, Multi-Task Learning and Mixture-of-Experts allowed sparsely sampled traits to benefit from shared feature representations learned across denser trait targets.</p>
+                </div>
+                <div class="finding-card">
+                    <div class="finding-head"><span class="finding-idx">02</span><h3>Evaluating across two spatial scales (1 km and 22 km)</h3></div>
+                    <p>Generating global trait maps at both 22 km (for Earth-system model compatibility) and 1 km (for regional ecological analysis) highlighted where fine-scale environmental predictors add signal versus where observation density limits certainty.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="psec" id="method">
+            <p class="psec-kicker">03 &middot; Method</p>
+            <h2>Three-stage pipeline</h2>
+            <div class="stage-grid">
+                <div class="stage-card">
+                    <div class="stage-num">STAGE 01</div>
+                    <h3>Multi-Source Data Fusion</h3>
+                    <p>Aligned 150-channel Earth observation and environmental rasters with GBIF citizen-science and sPlot vegetation-plot trait records.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-num">STAGE 02</div>
+                    <h3>MTL &amp; MoE Architectures</h3>
+                    <p>Implemented and trained PyTorch CNN, Multi-Task Learning, and Mixture-of-Experts models to predict all 37 functional traits jointly.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-num">STAGE 03</div>
+                    <h3>Global Inference &amp; Evaluation</h3>
+                    <p>Produced and evaluated global trait maps at 1 km and 22 km resolutions as part of the push toward planttraits.earth v2.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="psec" id="caveats">
+            <div class="caveats-box">
+                <p class="caveats-title">Honest Caveats</p>
+                <ul>
+                    <li><strong>Sampling bias in biodiversity data:</strong> GBIF and sPlot records are dense in temperate regions and sparse across the tropics and boreal zones, so extrapolation uncertainty increases outside well-sampled biomes.</li>
+                    <li><strong>Coarse-to-fine scale gap:</strong> Plot-level trait values do not always align one-to-one with 1 km satellite pixels in heterogeneous landscapes.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pfooter">
+        Dev Shree Saini &middot; ETH Zurich &middot; <a href="../index.html">Back to Portfolio</a>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('ptheme-toggle');
+        if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-theme');
+        const sync = () => {
+            const light = document.body.classList.contains('light-theme');
+            btn.innerHTML = light ? '<i class="fas fa-moon"></i><span>Dark</span>' : '<i class="fas fa-sun"></i><span>Light</span>';
+        };
+        sync();
+        btn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark');
+            sync();
+        });
+    </script>
+</body>
+</html>

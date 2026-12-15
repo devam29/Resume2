@@ -576,6 +576,30 @@ const I18N_DICT = {
         `Abschluss an der ETH Zürich im Mai 2027. Ich freue mich über den Austausch zu Einstiegsstellen, 6-monatigen Praktika in der Schweiz oder Projekten in Erdbeobachtung und Naturgefahren.`,
         `Diplômé de l'ETH Zurich en mai 2027. Ravi d'échanger au sujet de postes juniors, de stages de 6 mois en Suisse ou de projets en observation de la Terre et risques naturels.`],
     [`Last updated December 2026 · © 2026 Dev Shree Saini`]: [`Zuletzt aktualisiert: Dezember 2026 · © 2026 Dev Shree Saini`, `Dernière mise à jour : décembre 2026 · © 2026 Dev Shree Saini`],
+    [`MSc Thesis · Ongoing`]: [`Masterarbeit · Laufend`, `Mémoire de master · En cours`],
+    [`IEEE TGRS · Co-author`]: [`IEEE TGRS · Mitautor`, `IEEE TGRS · Co-auteur`],
+    [`Sem. Project 1 & RA`]: [`Semesterarbeit 1 & RA`, `Projet de semestre 1 et RA`],
+    [`Semester Project 2`]: [`Semesterarbeit 2`, `Projet de semestre 2`],
+    [`Published 2026`]: [`Veröffentlicht 2026`, `Publié en 2026`],
+    [`Nov 2026 – May 2027`]: [`Nov. 2026 – Mai 2027`, `nov. 2026 – mai 2027`],
+    [`Project Page`]: [`Projektseite`, `Page du projet`],
+    [`ETH Report`]: [`ETH-Bericht`, `Rapport ETH`],
+    [`Heavy Precipitation Detection from GNSS Wet Delay`]: [`Starkniederschlagserkennung aus GNSS Wet Delay`, `Détection des fortes précipitations par retard humide GNSS`],
+    [`Deep learning pipeline mapping potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global DEMs and validating against real avalanche observations. Supervised by Dr. Yves Bühler (SLF) and Prof. Dr. Konrad Schindler (ETH).`]: [
+        `Deep-Learning-Pipeline zur Kartierung potenzieller Lawinenanrissgebiete (PRAs) als einzelne Polygone aus hochauflösenden Geländemodellen über verschiedene Wiederkehrperioden, mit Übertrag auf gröbere globale Höhenmodelle und Validierung anhand realer Lawinenbeobachtungen. Betreut von Dr. Yves Bühler (SLF) und Prof. Dr. Konrad Schindler (ETH).`,
+        `Chaîne d'apprentissage profond cartographiant les zones potentielles de départ d'avalanches (PRA) sous forme de polygones individuels à partir de modèles de terrain haute résolution selon plusieurs périodes de retour, avec transfert vers des MNT globaux plus grossiers et validation sur des observations réelles d'avalanches. Encadré par Dr Yves Bühler (SLF) et Prof. Dr Konrad Schindler (ETH).`],
+    [`Adapted and fine-tuned the SAM2 foundation model for automatic segmentation of historical map images and time series, using video-based tile processing to share spatial context across image patches.`]: [
+        `Anpassung und Feinabstimmung des Foundation Models SAM2 für die automatische Segmentierung historischer Kartenbilder und Zeitreihen mit videobasierter Kachelverarbeitung zum Teilen von räumlichem Kontext zwischen Bildausschnitten.`,
+        `Adaptation et ajustement fin du modèle de fondation SAM2 pour la segmentation automatique d'images et de séries temporelles de cartes historiques, avec traitement des tuiles de type vidéo pour partager le contexte spatial entre fragments.`],
+    [`Used GNSS Zenith Wet Delay and ERA5 reanalysis to predict short-term heavy rainfall, benchmarking LSTM (F1 0.70) against XGBoost under identical splits. Scaled to 12 years across ~5,500 European stations and presented at SGM Bern (Dec 2025).`]: [
+        `Nutzung von GNSS Zenith Wet Delay und ERA5-Reanalyse zur Vorhersage von Starkregen, mit Vergleich von LSTM (<strong>F1 0,70</strong>) gegen XGBoost auf identischen Splits. Skaliert auf <strong>12 Jahre und rund 5500 europäische Stationen</strong>, präsentiert am SGM Bern (Dez. 2025).`,
+        `Utilisation du retard humide zénithal GNSS et de la réanalyse ERA5 pour prédire les fortes pluies à court terme, en comparant LSTM (<strong>F1 0,70</strong>) et XGBoost sur des partitions identiques. Étendu à <strong>12 ans sur ~5 500 stations européennes</strong> et présenté au SGM Berne (déc. 2025).`],
+    [`Extended planttraits.earth with CNN, Multi-Task Learning, and Mixture-of-Experts models mapping 37 plant functional traits globally at 1 km and 22 km from 150-channel EO data and GBIF/sPlot records.`]: [
+        `Erweiterung von <code>planttraits.earth</code> mit CNN-, Multi-Task-Learning- und Mixture-of-Experts-Modellen zur globalen Kartierung von <strong>37 funktionellen Pflanzenmerkmalen</strong> mit <strong>1 km und 22 km</strong> Auflösung aus 150-kanaligen EO-Daten und GBIF/sPlot-Daten.`,
+        `Extension de <code>planttraits.earth</code> avec des modèles CNN, multi-tâches et à mélange d'experts cartographiant <strong>37 traits fonctionnels des plantes</strong> à l'échelle mondiale à <strong>1 km et 22 km</strong> à partir de données EO à 150 canaux et de relevés GBIF/sPlot.`],
+    [`More & earlier projects (ISRO Sentinel-1 SAR flood detection, BTech Arc-SWAT hydrology, GIS)`]: [
+        `Weitere & frühere Projekte (ISRO Sentinel-1-SAR-Hochwassererkennung, BTech Arc-SWAT-Hydrologie, GIS)`,
+        `Autres projets et travaux antérieurs (détection d'inondations SAR Sentinel-1 à l'ISRO, hydrologie Arc-SWAT, SIG)`],
 };
 
 // Identical in every language: names, tools, paper titles, journals, institutions.

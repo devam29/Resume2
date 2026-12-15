@@ -83,8 +83,8 @@
     <!-- three.js is loaded on demand, only when the globe scrolls into view (see js/globe.js) -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/utilities.css?v=20261215b">
-    <link rel="stylesheet" href="css/styles.css?v=20261215b">
+    <link rel="stylesheet" href="css/utilities.css?v=20261215c">
+    <link rel="stylesheet" href="css/styles.css?v=20261215c">
 </head>
 
 <body>
@@ -151,67 +151,87 @@
         <div id="hero-space-elements"></div>
     </section>
 
-    <!-- Selected Projects Section (high up so visitors see proof of work immediately) -->
+    <!-- Selected Projects Section (4 flagship editorial rows + link to earlier projects) -->
     <section id="projects" class="section-spacing px-4 bg-[--bg-secondary] bg-opacity-30 satellite-track">
-        <div class="max-w-7xl mx-auto">
+        <div class="max-w-5xl mx-auto">
             <h2 class="section-heading text-center text-[--accent-primary]"><i class="fas fa-diagram-project mr-2"></i><span data-i18n>SELECTED PROJECTS</span></h2>
-            <div class="project-grid">
-                <article class="card proj proj-featured project-card" data-project="avalanche">
-                    <div class="proj-top"><span data-i18n class="project-tag">Natural Hazards</span><span data-i18n class="proj-badge">Ongoing &middot; MSc Thesis</span><div class="proj-logos"><img src="eth.png" alt="ETH Zurich" class="proj-org-logo" width="60" height="28"><img src="slf.svg" alt="WSL-SLF" class="proj-org-logo" width="60" height="28"></div></div>
-                    <h3 data-i18n class="proj-title">Avalanche Release Area Mapping with Deep Learning</h3>
-                    <p data-i18n class="proj-meta">ETH Zurich &amp; WSL-SLF &middot; Nov 2026 – May 2027</p>
-                    <p data-i18n class="proj-desc">Developing a deep learning method to map potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global elevation data and validating against real avalanche observations.</p>
-                    <ul class="proj-results"><li data-i18n>Polygon-level PRA mapping</li><li data-i18n>High-res &amp; global DEM transfer</li><li data-i18n>Supervised by Dr. Yves Bühler &amp; Prof. Konrad Schindler</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
+            <div class="proj-rows">
+                <article class="proj-row proj-row-featured">
+                    <div class="proj-row-meta">
+                        <span data-i18n class="proj-row-org">ETH Zurich &amp; WSL-SLF</span>
+                        <span data-i18n class="proj-row-date">Nov 2026 – May 2027</span>
+                        <span data-i18n class="proj-row-tag">MSc Thesis &middot; Ongoing</span>
+                        <div class="proj-row-logos">
+                            <img src="eth.png" alt="ETH Zurich" class="proj-org-logo" width="60" height="28">
+                            <img src="slf.svg" alt="WSL-SLF" class="proj-org-logo" width="60" height="28">
+                        </div>
+                    </div>
+                    <div class="proj-row-body">
+                        <h3 class="proj-row-title"><a href="projects/avalanche-pra.html" data-i18n>Avalanche Release Area Mapping with Deep Learning</a></h3>
+                        <p data-i18n class="proj-row-desc">Deep learning pipeline mapping potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global DEMs and validating against real avalanche observations. Supervised by Dr. Yves Bühler (SLF) and Prof. Dr. Konrad Schindler (ETH).</p>
+                        <p class="proj-row-pipeline">High-res DEMs &rarr; PyTorch Polygon Model &rarr; Global DEM Transfer &rarr; Field Validation</p>
+                        <div class="proj-row-links">
+                            <a href="projects/avalanche-pra.html" class="proj-link-main"><span data-i18n>Project Page</span> <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
                 </article>
-                <article class="card proj project-card" data-project="mapsam2">
-                    <div class="proj-top"><span data-i18n class="project-tag">Foundation Models</span><span data-i18n class="proj-badge">Published &middot; IEEE TGRS 2026</span></div>
-                    <h3 data-i18n class="proj-title">MapSAM2: Foundation Model for Map Segmentation</h3>
-                    <p data-i18n class="proj-meta">ETH Zurich &middot; Co-author</p>
-                    <p data-i18n class="proj-desc">Adapted and fine-tuned the SAM2 foundation model for automatic segmentation of historical maps, using video-based tile processing to share spatial context across image patches.</p>
-                    <ul class="proj-results"><li data-i18n>SAM2 foundation model</li><li data-i18n>Historical maps and time series</li><li data-i18n>Video-based tile processing</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
+
+                <article class="proj-row">
+                    <div class="proj-row-meta">
+                        <span data-i18n class="proj-row-org">ETH Zurich</span>
+                        <span data-i18n class="proj-row-date">Published 2026</span>
+                        <span data-i18n class="proj-row-tag">IEEE TGRS &middot; Co-author</span>
+                    </div>
+                    <div class="proj-row-body">
+                        <h3 class="proj-row-title"><a href="https://doi.org/10.1109/TGRS.2026.3678420" target="_blank" rel="noopener" data-i18n>MapSAM2: Foundation Model for Map Segmentation</a></h3>
+                        <p data-i18n class="proj-row-desc">Adapted and fine-tuned the SAM2 foundation model for automatic segmentation of historical map images and time series, using video-based tile processing to share spatial context across image patches.</p>
+                        <p class="proj-row-pipeline">Historical Map Tiles &rarr; SAM2 Video-Tile Fine-Tuning &rarr; Single-Map &amp; Time-Series Segmentation</p>
+                        <div class="proj-row-links">
+                            <a href="https://doi.org/10.1109/TGRS.2026.3678420" target="_blank" rel="noopener" class="proj-link-main"><span data-i18n>Read Paper</span> <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
                 </article>
-                <article class="card proj project-card" data-project="planttraits">
-                    <div class="proj-top"><span data-i18n class="project-tag">Deep Learning</span></div>
-                    <h3 data-i18n class="proj-title">Better Maps of Plant Functional Traits</h3>
-                    <p data-i18n class="proj-meta">ETH Zurich &middot; Semester Project 2</p>
-                    <p data-i18n class="proj-desc">CNN, Multi-Task Learning, and Mixture-of-Experts models mapping 37 plant functional traits globally, combining 150-channel Earth observation data with GBIF and sPlot biodiversity records.</p>
-                    <ul class="proj-results"><li data-i18n>37 traits</li><li data-i18n>1 km and 22 km global maps</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
+
+                <article class="proj-row">
+                    <div class="proj-row-meta">
+                        <span data-i18n class="proj-row-org">ETH Zurich</span>
+                        <span data-i18n class="proj-row-date">2025 – 2026</span>
+                        <span data-i18n class="proj-row-tag">Sem. Project 1 &amp; RA</span>
+                    </div>
+                    <div class="proj-row-body">
+                        <h3 class="proj-row-title"><a href="projects/gnss-precipitation.html" data-i18n>Heavy Precipitation Detection from GNSS Wet Delay</a></h3>
+                        <p data-i18n class="proj-row-desc">Used GNSS Zenith Wet Delay and ERA5 reanalysis to predict short-term heavy rainfall, benchmarking LSTM (<strong>F1 0.70</strong>) against XGBoost under identical splits. Scaled to <strong>12 years across ~5,500 European stations</strong> and presented at SGM Bern (Dec 2025).</p>
+                        <p class="proj-row-pipeline">GNSS ZWD + ERA5 (NetCDF/GRIB) &rarr; QC &amp; Filtering &rarr; PyTorch LSTM / XGBoost &rarr; Rainfall Detection</p>
+                        <div class="proj-row-links">
+                            <a href="projects/gnss-precipitation.html" class="proj-link-main"><span data-i18n>Project Page</span> <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/740422" target="_blank" rel="noopener" class="proj-link-sec"><span data-i18n>ETH Report</span> <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
                 </article>
-                <article class="card proj project-card" data-project="gnss">
-                    <div class="proj-top"><span data-i18n class="project-tag">Machine Learning</span></div>
-                    <h3 data-i18n class="proj-title">Heavy Precipitation from GNSS Wet Delay</h3>
-                    <p data-i18n class="proj-meta">ETH Zurich &middot; Semester Project 1</p>
-                    <p data-i18n class="proj-desc">Used GNSS Zenith Wet Delay as a proxy for atmospheric water vapour to predict short-term heavy rainfall, benchmarking LSTM, XGBoost, and other architectures on GNSS and ERA5 data.</p>
-                    <ul class="proj-results"><li data-i18n>LSTM best: F1 0.70</li><li data-i18n>GNSS + ERA5 data</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
+
+                <article class="proj-row">
+                    <div class="proj-row-meta">
+                        <span data-i18n class="proj-row-org">ETH Zurich</span>
+                        <span data-i18n class="proj-row-date">2025 – 2026</span>
+                        <span data-i18n class="proj-row-tag">Semester Project 2</span>
+                    </div>
+                    <div class="proj-row-body">
+                        <h3 class="proj-row-title"><a href="projects/plant-traits.html" data-i18n>Better Maps of Plant Functional Traits</a></h3>
+                        <p data-i18n class="proj-row-desc">Extended <code>planttraits.earth</code> with CNN, Multi-Task Learning, and Mixture-of-Experts models mapping <strong>37 plant functional traits</strong> globally at <strong>1 km and 22 km</strong> from 150-channel EO data and GBIF/sPlot records.</p>
+                        <p class="proj-row-pipeline">150-ch EO + GBIF / sPlot &rarr; CNN / MTL / MoE &rarr; 37 Global Trait Maps (1 km &amp; 22 km)</p>
+                        <div class="proj-row-links">
+                            <a href="projects/plant-traits.html" class="proj-link-main"><span data-i18n>Project Page</span> <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://planttraits.earth" target="_blank" rel="noopener" class="proj-link-sec"><span>planttraits.earth</span> <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
                 </article>
-                <article class="card proj project-card" data-project="sarflood">
-                    <div class="proj-top"><span data-i18n class="project-tag">Deep Learning</span></div>
-                    <h3 data-i18n class="proj-title">Flood Detection from Sentinel-1 SAR</h3>
-                    <p data-i18n class="proj-meta">IIRS, ISRO &middot; 2023</p>
-                    <p data-i18n class="proj-desc">Trained a PyTorch U-Net on Sentinel-1 radar imagery, which penetrates monsoon cloud cover, with four years of gridded rainfall added as extra input channels.</p>
-                    <ul class="proj-results"><li data-i18n>92% accuracy</li><li data-i18n>F1 0.70</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
-                </article>
-                <article class="card proj project-card" data-project="flood">
-                    <div class="proj-top"><span data-i18n class="project-tag">Hydrology</span></div>
-                    <h3 data-i18n class="proj-title">Flood Risk Mapping with Arc-SWAT</h3>
-                    <p data-i18n class="proj-meta">VIT Vellore &middot; BTech thesis &middot; Dhansiri Basin, India</p>
-                    <p data-i18n class="proj-desc">Hydrological modelling of the Dhansiri River watershed to map flood risk, combining a calibrated SWAT model with Sentinel-2 land use classification.</p>
-                    <ul class="proj-results"><li data-i18n>NSE 0.84</li><li data-i18n>R² 0.90</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
-                </article>
-                <article class="card proj project-card" data-project="groundwater">
-                    <div class="proj-top"><span data-i18n class="project-tag">GIS Analysis</span></div>
-                    <h3 data-i18n class="proj-title">Groundwater Potential Zoning</h3>
-                    <p data-i18n class="proj-meta">Ahmedabad, India</p>
-                    <p data-i18n class="proj-desc">Multi-criteria analysis (AHP) with satellite-derived indicators and GIS to map groundwater potential zones, validated against field measurements.</p>
-                    <ul class="proj-results"><li data-i18n>89% medium to high potential</li><li data-i18n>AHP + GIS</li></ul>
-                    <button data-i18n type="button" class="proj-more" aria-haspopup="dialog">View details <i class="fas fa-arrow-right"></i></button>
-                </article>
+            </div>
+
+            <div class="proj-archive-bar">
+                <a href="projects/index.html" class="proj-archive-link">
+                    <span data-i18n>More &amp; earlier projects (ISRO Sentinel-1 SAR flood detection, BTech Arc-SWAT hydrology, GIS)</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
         </div>
     </section>
@@ -649,8 +669,8 @@
 
     <a href="#" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
 
-    <script src="js/i18n.js?v=20261215b"></script>
-    <script src="js/main.js?v=20261215b"></script>
-    <script src="js/globe.js?v=20261215b"></script>
+    <script src="js/i18n.js?v=20261215c"></script>
+    <script src="js/main.js?v=20261215c"></script>
+    <script src="js/globe.js?v=20261215c"></script>
 </body>
 </html>

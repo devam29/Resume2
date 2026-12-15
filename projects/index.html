@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects | Dev Shree Saini</title>
+    <meta name="description" content="Complete archive of selected and earlier projects in Earth observation, natural hazards, geospatial machine learning, and hydrology by Dev Shree Saini.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text x='0' y='20' font-size='20'>🛰️</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/project.css?v=20261215">
+</head>
+<body>
+    <nav class="pnav">
+        <div class="pnav-inner">
+            <a href="../index.html#projects" class="pnav-back"><i class="fas fa-arrow-left"></i> Dev Shree Saini</a>
+            <div class="pnav-links">
+                <span class="pnav-anchors">
+                    <a href="#selected">Selected</a> &nbsp;&middot;&nbsp;
+                    <a href="#earlier">Earlier Work</a>
+                </span>
+                <button type="button" class="ptheme-btn" id="ptheme-toggle"><i class="fas fa-sun"></i><span>Light</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pwrap">
+        <header class="phero">
+            <div class="peyebrow">Project Archive</div>
+            <h1>All Projects</h1>
+            <p class="phero-sub">Selected ETH Zurich and WSL-SLF research projects at the top, followed by earlier remote sensing, hydrology, and GIS work from IIRS (ISRO) and VIT Vellore.</p>
+        </header>
+
+        <section class="psec" id="selected">
+            <p class="psec-kicker">01 &middot; ETH Zurich &amp; WSL-SLF (2024 – 2027)</p>
+            <h2>Selected Projects</h2>
+            <div class="arch-list">
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>ETH Zurich &amp; WSL-SLF</strong>
+                        Nov 2026 – May 2027<br>
+                        <span class="arch-tag">MSc Thesis</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">Avalanche Release Area Mapping with Deep Learning</h3>
+                        <p class="arch-desc">Deep learning pipeline mapping potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global DEMs and validating against real avalanche observations.</p>
+                        <div class="arch-stack">PyTorch &middot; GeoPandas &middot; Rasterio &middot; Python</div>
+                        <div class="arch-links">
+                            <a href="avalanche-pra.html">Project Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>ETH Zurich</strong>
+                        Published 2026<br>
+                        <span class="arch-tag">IEEE TGRS</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">MapSAM2: Foundation Model for Map Segmentation</h3>
+                        <p class="arch-desc">Co-authored adaptation of the SAM2 foundation model for automatic segmentation of historical map images and time series, using video-based tile processing to preserve spatial context across image patches.</p>
+                        <div class="arch-stack">SAM2 &middot; PyTorch &middot; Foundation Models &middot; Segmentation</div>
+                        <div class="arch-links">
+                            <a href="https://doi.org/10.1109/TGRS.2026.3678420" target="_blank" rel="noopener">Read Paper <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>ETH Zurich</strong>
+                        2025 – 2026<br>
+                        <span class="arch-tag">Sem. Project 1 + RA</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">Heavy Precipitation Detection from GNSS Zenith Wet Delay</h3>
+                        <p class="arch-desc">Benchmarked LSTM (<strong>F1 0.70</strong>) and XGBoost on GNSS Zenith Wet Delay and ERA5 reanalysis to detect heavy rainfall, then scaled to 12 years across ~5,500 European stations and presented at SGM Bern (Dec 2025).</p>
+                        <div class="arch-stack">Python &middot; PyTorch &middot; LSTM &middot; XGBoost &middot; GNSS &middot; ERA5</div>
+                        <div class="arch-links">
+                            <a href="gnss-precipitation.html">Project Page <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/740422" target="_blank" rel="noopener">ETH Report <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>ETH Zurich</strong>
+                        2025 – 2026<br>
+                        <span class="arch-tag">Sem. Project 2</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">Better Maps of Plant Functional Traits</h3>
+                        <p class="arch-desc">Extended <code>planttraits.earth</code> with CNN, Multi-Task Learning, and Mixture-of-Experts models mapping <strong>37 plant functional traits</strong> globally at 1 km and 22 km from 150-channel EO data and GBIF/sPlot records.</p>
+                        <div class="arch-stack">PyTorch &middot; Multi-Task Learning &middot; Mixture-of-Experts &middot; EO</div>
+                        <div class="arch-links">
+                            <a href="plant-traits.html">Project Page <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://planttraits.earth" target="_blank" rel="noopener">planttraits.earth <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="psec" id="earlier">
+            <p class="psec-kicker">02 &middot; Earlier Work (2022 – 2023)</p>
+            <h2>Earlier Remote Sensing, Hydrology &amp; GIS Projects</h2>
+            <div class="arch-list">
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>IIRS, ISRO</strong>
+                        Dehradun, India &middot; 2023<br>
+                        <span class="arch-tag">SAR Deep Learning</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">Flood Detection from Sentinel-1 SAR</h3>
+                        <p class="arch-desc">Trained a PyTorch U-Net on Sentinel-1 radar imagery (which penetrates monsoon cloud cover) combined with four years of gridded rainfall channels, reaching <strong>92% accuracy and 0.70 F1</strong> on held-out monsoon flood scenes.</p>
+                        <div class="arch-stack">PyTorch &middot; U-Net &middot; Sentinel-1 SAR &middot; Python</div>
+                    </div>
+                </article>
+
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>VIT Vellore</strong>
+                        BTech Thesis &middot; 2023<br>
+                        <span class="arch-tag">Hydrology</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">Flood Risk Mapping with Arc-SWAT (Dhansiri Basin, India)</h3>
+                        <p class="arch-desc">Calibrated a SWAT hydrological model (<strong>NSE 0.84, R&sup2; 0.90</strong>) combined with Sentinel-2 land use classification to map flood-prone zones and recommend mitigation measures for the Dhansiri River watershed.</p>
+                        <div class="arch-stack">Arc-SWAT &middot; QGIS &middot; Sentinel-2 &middot; Hydrology</div>
+                        <div class="arch-links">
+                            <a href="https://drive.google.com/file/d/1jcM9XI5UxNMKiRylLJl1HHvX11Jxitwx/view?usp=sharing" target="_blank" rel="noopener">View Report <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="arch-row">
+                    <div class="arch-meta">
+                        <strong>VIT Vellore</strong>
+                        Ahmedabad, India &middot; 2022<br>
+                        <span class="arch-tag">GIS Analysis</span>
+                    </div>
+                    <div>
+                        <h3 class="arch-title">Groundwater Potential Zoning (AHP + GIS)</h3>
+                        <p class="arch-desc">Multi-criteria Analytical Hierarchy Process (AHP) combining satellite-derived indicators and GIS layers to map groundwater potential zones across Ahmedabad (<strong>89% medium-to-high potential</strong>), validated against field measurements.</p>
+                        <div class="arch-stack">GIS &middot; AHP &middot; Remote Sensing &middot; Python</div>
+                        <div class="arch-links">
+                            <a href="https://drive.google.com/file/d/1Hh1tKMtwem4-m5QyzUK0gCcLuf_go8UB/view?usp=drive_link" target="_blank" rel="noopener">View Report <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pfooter">
+        Dev Shree Saini &middot; <a href="../index.html">Back to Portfolio</a>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('ptheme-toggle');
+        if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-theme');
+        const sync = () => {
+            const light = document.body.classList.contains('light-theme');
+            btn.innerHTML = light ? '<i class="fas fa-moon"></i><span>Dark</span>' : '<i class="fas fa-sun"></i><span>Light</span>';
+        };
+        sync();
+        btn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark');
+            sync();
+        });
+    </script>
+</body>
+</html>
