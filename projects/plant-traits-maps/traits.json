@@ -1,0 +1,367 @@
+{
+  "bounds": [
+    [
+      -60.0,
+      -180.0
+    ],
+    [
+      78.0,
+      180.0
+    ]
+  ],
+  "count": 32,
+  "traits": [
+    {
+      "id": "3106",
+      "short": "Plant height",
+      "name": "Plant Height (Vegetative)",
+      "unit": "m",
+      "file": "3106.png",
+      "p2": 0.113,
+      "p98": 14.659,
+      "r2": 0.11,
+      "pearson_r": 0.476
+    },
+    {
+      "id": "3117",
+      "short": "SLA",
+      "name": "Specific Leaf Area",
+      "unit": "m\u00b2 kg\u207b\u00b9",
+      "file": "3117.png",
+      "p2": 6.99,
+      "p98": 20.183,
+      "r2": 0.376,
+      "pearson_r": 0.614
+    },
+    {
+      "id": "50",
+      "short": "Leaf N (area)",
+      "name": "Leaf Nitrogen Content (per area)",
+      "unit": "g m\u207b\u00b2",
+      "file": "50.png",
+      "p2": 1.168,
+      "p98": 2.442,
+      "r2": 0.457,
+      "pearson_r": 0.691
+    },
+    {
+      "id": "146",
+      "short": "Leaf C/N ratio",
+      "name": "Leaf Carbon/Nitrogen Ratio",
+      "unit": "g g\u207b\u00b9",
+      "file": "146.png",
+      "p2": 19.742,
+      "p98": 36.834,
+      "r2": 0.41,
+      "pearson_r": 0.654
+    },
+    {
+      "id": "4",
+      "short": "SSD",
+      "name": "Stem Specific Density",
+      "unit": "g cm\u207b\u00b3",
+      "file": "4.png",
+      "p2": 0.369,
+      "p98": 0.607,
+      "r2": 0.4,
+      "pearson_r": 0.633
+    },
+    {
+      "id": "14",
+      "short": "Leaf N (mass)",
+      "name": "Leaf Nitrogen Content (per mass)",
+      "unit": "mg g\u207b\u00b9",
+      "file": "14.png",
+      "p2": 13.787,
+      "p98": 23.686,
+      "r2": 0.372,
+      "pearson_r": 0.61
+    },
+    {
+      "id": "13",
+      "short": "Leaf C",
+      "name": "Leaf Carbon Content",
+      "unit": "mg g\u207b\u00b9",
+      "file": "13.png",
+      "p2": 428.378,
+      "p98": 490.188,
+      "r2": 0.362,
+      "pearson_r": 0.606
+    },
+    {
+      "id": "15",
+      "short": "Leaf P",
+      "name": "Leaf Phosphorus Content",
+      "unit": "mg g\u207b\u00b9",
+      "file": "15.png",
+      "p2": 1.063,
+      "p98": 1.96,
+      "r2": 0.344,
+      "pearson_r": 0.587
+    },
+    {
+      "id": "46",
+      "short": "Leaf thickness",
+      "name": "Leaf Thickness",
+      "unit": "mm",
+      "file": "46.png",
+      "p2": 0.187,
+      "p98": 0.374,
+      "r2": 0.349,
+      "pearson_r": 0.608
+    },
+    {
+      "id": "47",
+      "short": "LDMC",
+      "name": "Leaf Dry Matter Content",
+      "unit": "g g\u207b\u00b9",
+      "file": "47.png",
+      "p2": 0.104,
+      "p98": 0.113,
+      "r2": 0.327,
+      "pearson_r": 0.577
+    },
+    {
+      "id": "3120",
+      "short": "Leaf water content",
+      "name": "Leaf Water Content",
+      "unit": "g g\u207b\u00b9",
+      "file": "3120.png",
+      "p2": 2.379,
+      "p98": 4.038,
+      "r2": 0.273,
+      "pearson_r": 0.524
+    },
+    {
+      "id": "281",
+      "short": "Stem conduit diameter",
+      "name": "Stem Conduit Diameter",
+      "unit": "\u03bcm",
+      "file": "281.png",
+      "p2": 26.246,
+      "p98": 105.719,
+      "r2": 0.356,
+      "pearson_r": 0.602
+    },
+    {
+      "id": "78",
+      "short": "Leaf delta 15N",
+      "name": "Leaf Nitrogen Isotope (\u03b4\u00b9\u2075N)",
+      "unit": "ppm",
+      "file": "78.png",
+      "p2": -3.151,
+      "p98": 2.966,
+      "r2": 0.327,
+      "pearson_r": 0.573
+    },
+    {
+      "id": "95",
+      "short": "Seed germination rate",
+      "name": "Seed Germination Rate",
+      "unit": "days",
+      "file": "95.png",
+      "p2": 78.55,
+      "p98": 91.828,
+      "r2": 0.291,
+      "pearson_r": 0.552
+    },
+    {
+      "id": "6",
+      "short": "Rooting depth",
+      "name": "Rooting Depth",
+      "unit": "m",
+      "file": "6.png",
+      "p2": 0.26,
+      "p98": 1.64,
+      "r2": 0.29,
+      "pearson_r": 0.578
+    },
+    {
+      "id": "145",
+      "short": "Leaf width",
+      "name": "Leaf Width",
+      "unit": "mm",
+      "file": "145.png",
+      "p2": 0.393,
+      "p98": 4.555,
+      "r2": 0.237,
+      "pearson_r": 0.505
+    },
+    {
+      "id": "169",
+      "short": "Stem conduit density",
+      "name": "Stem Conduit Density",
+      "unit": "mm\u207b\u00b2",
+      "file": "169.png",
+      "p2": 14.744,
+      "p98": 540.571,
+      "r2": 0.235,
+      "pearson_r": 0.523
+    },
+    {
+      "id": "55",
+      "short": "Leaf dry mass",
+      "name": "Leaf Dry Mass",
+      "unit": "g",
+      "file": "55.png",
+      "p2": 8.948,
+      "p98": 457.342,
+      "r2": 0.207,
+      "pearson_r": 0.497
+    },
+    {
+      "id": "144",
+      "short": "Leaf length",
+      "name": "Leaf Length",
+      "unit": "mm",
+      "file": "144.png",
+      "p2": 21.136,
+      "p98": 112.732,
+      "r2": 0.198,
+      "pearson_r": 0.479
+    },
+    {
+      "id": "3113",
+      "short": "Leaf area",
+      "name": "Leaf Area (Leaflet)",
+      "unit": "mm\u00b2",
+      "file": "3113.png",
+      "p2": 108.052,
+      "p98": 4292.105,
+      "r2": 0.198,
+      "pearson_r": 0.482
+    },
+    {
+      "id": "21",
+      "short": "Stem diameter",
+      "name": "Stem Diameter",
+      "unit": "m",
+      "file": "21.png",
+      "p2": 0.008,
+      "p98": 0.116,
+      "r2": 0.196,
+      "pearson_r": 0.481
+    },
+    {
+      "id": "3112",
+      "short": "Leaf area (3112)",
+      "name": "Leaf Area (Whole Leaf)",
+      "unit": "mm\u00b2",
+      "file": "3112.png",
+      "p2": 127.42,
+      "p98": 5568.395,
+      "r2": 0.18,
+      "pearson_r": 0.466
+    },
+    {
+      "id": "163",
+      "short": "Leaf fresh mass",
+      "name": "Leaf Fresh Mass",
+      "unit": "g",
+      "file": "163.png",
+      "p2": 0.043,
+      "p98": 1.05,
+      "r2": 0.166,
+      "pearson_r": 0.419
+    },
+    {
+      "id": "27",
+      "short": "Seed length",
+      "name": "Seed Length",
+      "unit": "mm",
+      "file": "27.png",
+      "p2": 1.913,
+      "p98": 8.639,
+      "r2": 0.161,
+      "pearson_r": 0.451
+    },
+    {
+      "id": "237",
+      "short": "Dispersal unit length",
+      "name": "Dispersal Unit Length",
+      "unit": "mm",
+      "file": "237.png",
+      "p2": 1.841,
+      "p98": 7.471,
+      "r2": 0.15,
+      "pearson_r": 0.445
+    },
+    {
+      "id": "1080",
+      "short": "SRL",
+      "name": "Specific Root Length",
+      "unit": "cm g\u207b\u00b9",
+      "file": "1080.png",
+      "p2": 746.866,
+      "p98": 4357.789,
+      "r2": 0.104,
+      "pearson_r": 0.368
+    },
+    {
+      "id": "614",
+      "short": "SRL (fine)",
+      "name": "Specific Fine Root Length",
+      "unit": "cm g\u207b\u00b9",
+      "file": "614.png",
+      "p2": 1960.602,
+      "p98": 6047.971,
+      "r2": 0.081,
+      "pearson_r": 0.354
+    },
+    {
+      "id": "297",
+      "short": "Wood ray density",
+      "name": "Wood Ray Density",
+      "unit": "mm\u207b\u00b9",
+      "file": "297.png",
+      "p2": 7.147,
+      "p98": 12.388,
+      "r2": 0.059,
+      "pearson_r": 0.267
+    },
+    {
+      "id": "282",
+      "short": "Conduit element length",
+      "name": "Conduit Element Length",
+      "unit": "\u03bcm",
+      "file": "282.png",
+      "p2": 363.182,
+      "p98": 703.805,
+      "r2": 0.039,
+      "pearson_r": 0.306
+    },
+    {
+      "id": "138",
+      "short": "Seed number",
+      "name": "Seed Number per Reproduction Unit",
+      "unit": "",
+      "file": "138.png",
+      "p2": 78.73,
+      "p98": 11153.184,
+      "r2": 0.033,
+      "pearson_r": 0.191
+    },
+    {
+      "id": "289",
+      "short": "Wood fiber lengths",
+      "name": "Wood Fiber Length",
+      "unit": "\u03bcm",
+      "file": "289.png",
+      "p2": 832.838,
+      "p98": 1479.637,
+      "r2": 0.007,
+      "pearson_r": 0.242
+    },
+    {
+      "id": "26",
+      "short": "Seed mass",
+      "name": "Seed Dry Mass",
+      "unit": "mg",
+      "file": "26.png",
+      "p2": 0.407,
+      "p98": 25.881,
+      "r2": -0.002,
+      "pearson_r": 0.035
+    }
+  ]
+}
