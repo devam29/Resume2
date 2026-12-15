@@ -45,16 +45,10 @@
             </div>
         </header>
 
-        <div class="metric-strip" aria-label="Key metrics">
-            <div><div class="m-val">0.70 F1</div><div class="m-label">Best model (LSTM)</div></div>
-            <div><div class="m-val">~5,500</div><div class="m-label">European GNSS stations</div></div>
-            <div><div class="m-val">12 years</div><div class="m-label">GNSS ZWD + ERA5 archive</div></div>
-        </div>
-
         <section class="wide-figure" id="interactive-map" aria-label="Interactive European GNSS Station Explorer">
             <div class="demo-shell">
                 <div class="demo-bar">
-                    <span><strong>Interactive Station Explorer (517 test stations)</strong> &middot; Filter by F1 / TFR / FFR, use Quick Inspect, or click any station to compare ERA5 rainfall against LSTM, U-Net, and XGBoost.</span>
+                    <span><strong>Interactive Station Map (517 test stations)</strong> &middot; Click any station to compare ERA5 rainfall with LSTM, U-Net, and XGBoost predictions.</span>
                     <a href="https://devam29.github.io/gnss_map_visualization/" target="_blank" rel="noopener">Open Fullscreen <i class="fas fa-external-link-alt"></i></a>
                 </div>
                 <iframe class="demo-frame" src="https://devam29.github.io/gnss_map_visualization/" title="Interactive European GNSS Station Heavy-Precipitation Explorer" loading="lazy"></iframe>
@@ -63,22 +57,22 @@
 
         <section class="psec" id="overview">
             <h2>Overview</h2>
-            <p>Short-term heavy-precipitation warnings need atmospheric moisture signals that update faster and at higher station density than reanalysis products alone. Ground GNSS receivers continuously measure Zenith Wet Delay (ZWD), which tracks integrated atmospheric water vapour overhead.</p>
-            <p>I built Python pipelines to ingest, quality-control, and align multi-year GNSS ZWD time series with ERA5 meteorological reanalysis (NetCDF/GRIB), then benchmarked sequence and tree-based models on heavy-rainfall detection. Following the semester project, I continued as a Research Assistant in the Space Geodesy group to scale the workflow to 12 years across ~5,500 European stations.</p>
-            <p class="pipeline-inline">GNSS ZWD + ERA5 (NetCDF/GRIB) &rarr; QC &amp; Outlier Filtering &rarr; Temporal Windows &rarr; LSTM / U-Net / XGBoost &rarr; Heavy-Rainfall Detection</p>
+            <p>Ground GNSS stations continuously measure Zenith Wet Delay (ZWD), which tracks atmospheric water vapour overhead and updates faster than reanalysis products. In this project, I tested whether ZWD time series can help detect short-term heavy rainfall across Europe.</p>
+            <p>I wrote Python pipelines to process and align GNSS ZWD data with ERA5 reanalysis (NetCDF/GRIB), then compared sequence and tree-based models on heavy-rainfall detection. During my Research Assistant work in the Space Geodesy group, I scaled the pipeline from 1 year to 12 years across ~5,500 European stations.</p>
+            <p class="pipeline-inline">GNSS ZWD + ERA5 (NetCDF/GRIB) &rarr; QC &amp; Filtering &rarr; Temporal Windows &rarr; LSTM / U-Net / XGBoost &rarr; Heavy-Rainfall Detection</p>
         </section>
 
         <section class="psec" id="results">
             <h2>Results</h2>
-            <p>Under identical spatial and temporal train/test splits, the PyTorch LSTM captured the pre-event moisture build-up and rapid ZWD drop better than static-window XGBoost and other tested baselines, reaching the highest overall F1 score (<strong>0.70</strong>).</p>
-            <p>Scaling from 1 to 12 years exposed station outages, receiver jumps, and timestamp mismatches between GNSS and ERA5 grids. Building automated quality control and outlier filtering produced the largest gains in reliability across the continental dataset.</p>
+            <p>On identical train/test splits, the PyTorch LSTM reached the highest F1 score (<strong>0.70</strong>), performing better than XGBoost and the other tested baselines.</p>
+            <p>When scaling from 1 to 12 years, data issues (missing periods, receiver jumps, and timestamp mismatches between GNSS and ERA5) mattered just as much as the model choice. Adding automated quality control and outlier filtering made the pipeline reliable at European scale.</p>
             <table class="ptable">
                 <thead>
-                    <tr><th>Phase</th><th>Stations</th><th>Duration</th><th>Outcome</th></tr>
+                    <tr><th>Stage</th><th>Stations</th><th>Duration</th><th>Outcome</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td>Semester Project 1 (ETH)</td><td class="mono">~3,200</td><td class="mono">1 year</td><td class="mono">LSTM best (F1 0.70)</td></tr>
-                    <tr><td>Space Geodesy RA Extension</td><td class="mono">~5,500</td><td class="mono">12 years</td><td class="mono">Full QC + SGM Bern 2025</td></tr>
+                    <tr><td>Semester Project 1</td><td class="mono">~3,200</td><td class="mono">1 year</td><td class="mono">LSTM best (F1 0.70)</td></tr>
+                    <tr><td>During RA work</td><td class="mono">~5,500</td><td class="mono">12 years</td><td class="mono">Full QC, presented at SGM Bern (Dec 2025)</td></tr>
                 </tbody>
             </table>
         </section>

@@ -42,17 +42,11 @@
             </div>
         </header>
 
-        <div class="metric-strip" aria-label="Key metrics">
-            <div><div class="m-val">37 traits</div><div class="m-label">Jointly predicted from GBIF &amp; sPlot</div></div>
-            <div><div class="m-val">150 ch.</div><div class="m-label">EO &amp; environmental predictors</div></div>
-            <div><div class="m-val">1 &amp; 22 km</div><div class="m-label">Global map resolutions</div></div>
-        </div>
-
         <section class="psec" id="overview">
             <h2>Overview</h2>
-            <p>Plant functional traits (such as leaf mass per area, plant height, and wood density) are core inputs for global ecosystem and carbon-cycle models, yet ground measurements are sparse and unevenly distributed across biomes.</p>
-            <p>Building on the <code>planttraits.earth</code> framework, I trained and compared CNN, Multi-Task Learning (MTL), and Mixture-of-Experts (MoE) architectures that combine 150-channel Earth observation and climate layers with GBIF and sPlot observations to predict 37 traits simultaneously at 1 km and 22 km resolutions.</p>
-            <p class="pipeline-inline">150-ch EO Predictors + GBIF / sPlot &rarr; CNN / MTL / MoE Models &rarr; 37 Plant Functional Traits (1 km &amp; 22 km Global Maps)</p>
+            <p>Plant functional traits (such as leaf mass per area, height, and wood density) are used in global ecosystem and carbon models, but field measurements are sparse and unevenly spread around the world.</p>
+            <p>Building on <code>planttraits.earth</code>, I trained CNN, Multi-Task Learning, and Mixture-of-Experts models that combine 150-channel Earth observation and climate layers with GBIF and sPlot observations to map 37 plant traits globally at 1 km and 22 km resolutions.</p>
+            <p class="pipeline-inline">150-ch EO Predictors + GBIF / sPlot &rarr; CNN / MTL / MoE &rarr; 37 Global Trait Maps (1 km &amp; 22 km)</p>
         </section>
 
         <section class="psec" id="method">

@@ -27,9 +27,9 @@
 
     <main class="pwrap">
         <header class="phero">
-            <p class="pmeta-top">MSc Thesis &middot; ETH Zurich &amp; WSL-SLF &middot; Nov 2026 – May 2027</p>
+            <p class="pmeta-top">MSc Thesis &middot; ETH Zurich &amp; WSL-SLF &middot; Dec 2026 – May 2027</p>
             <h1>Avalanche Release Area Mapping with Deep Learning</h1>
-            <p class="phero-sub">Learning to predict potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, and testing transfer to coarser global elevation data.</p>
+            <p class="phero-sub">Mapping potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, and testing transfer to coarser global elevation data.</p>
             <div class="phero-byline">
                 <span>Supervised by <strong>Dr. Yves Bühler</strong> (WSL-SLF) &amp; <strong>Prof. Dr. Konrad Schindler</strong> (ETH Zurich, PRS)</span>
                 <span class="phero-logos">
@@ -42,27 +42,21 @@
             </div>
         </header>
 
-        <div class="metric-strip" aria-label="Project scope">
-            <div><div class="m-val">Polygons</div><div class="m-label">Individual PRA objects, not merged masks</div></div>
-            <div><div class="m-val">Multi-RP</div><div class="m-label">Frequent to extreme return periods</div></div>
-            <div><div class="m-val">Global DEM</div><div class="m-label">Transfer from high-res alpine to coarse DEMs</div></div>
-        </div>
-
         <section class="psec" id="overview">
             <h2>Overview</h2>
-            <p>Potential avalanche release areas (PRAs) are the starting input for dynamic avalanche simulations and alpine hazard zoning. Operational PRA workflows rely on rule-based terrain thresholds (slope, curvature, roughness, forest cover) tuned for specific high-resolution alpine DEMs, which makes them hard to adapt to new mountain regions or coarser elevation datasets.</p>
-            <p>In this thesis, I am developing a deep learning pipeline in PyTorch that maps PRAs directly as individual polygons from terrain models across return periods, tests how well the model transfers to coarser global elevation data, and validates predictions against real avalanche observations.</p>
+            <p>Potential avalanche release areas (PRAs) are the starting input for avalanche runout simulations and hazard mapping. Current operational workflows rely on rule-based terrain criteria (slope, curvature, roughness, forest cover) tuned for high-resolution alpine DEMs, which makes them hard to transfer to new mountain regions or coarser elevation data.</p>
+            <p>In my Master's thesis, I am building a PyTorch deep learning workflow to predict PRAs as individual polygons directly from terrain models across return periods. I am also testing how well the model transfers to coarser global DEMs and validating the outputs against real avalanche observations.</p>
             <p class="pipeline-inline">High-res Alpine DEMs &rarr; Terrain Features &rarr; PyTorch Polygon Model &rarr; Global DEM Transfer &rarr; Validation vs. Observed Avalanches</p>
         </section>
 
         <section class="psec" id="method">
             <h2>Method</h2>
-            <h3>1. Terrain and return-period preparation</h3>
-            <p>Align high-resolution digital elevation models, derived topographic layers, and reference PRA polygon inventories across multiple return periods using Rasterio and GeoPandas.</p>
+            <h3>1. Terrain and return-period data</h3>
+            <p>Prepare aligned high-resolution digital elevation models, topographic derivatives, and reference PRA polygons across multiple return periods using Rasterio and GeoPandas.</p>
             <h3>2. Polygon-level deep learning</h3>
-            <p>Train PyTorch models to delineate individual release polygons rather than merged binary masks, preserving the separate release zones required by downstream avalanche runout simulations.</p>
+            <p>Train PyTorch models to output individual release polygons instead of merged binary masks, keeping separate release zones intact for downstream runout models.</p>
             <h3>3. Transfer to global elevation data</h3>
-            <p>Evaluate spatial generalisation on coarser global DEMs (where high-resolution alpine LiDAR is unavailable) to quantify how much release-area structure can be recovered outside data-rich regions.</p>
+            <p>Test the trained model on coarser global DEMs to see how much release-area detail can still be recovered in mountain regions without high-resolution LiDAR.</p>
         </section>
 
         <section class="psec" id="evaluation">
