@@ -83,8 +83,8 @@
     <!-- three.js is loaded on demand, only when the globe scrolls into view (see js/globe.js) -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/utilities.css">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/utilities.css?v=20261215b">
+    <link rel="stylesheet" href="css/styles.css?v=20261215b">
 </head>
 
 <body>
@@ -125,7 +125,7 @@
     <section id="hero" class="hero-section px-4 relative">
         <div class="hero-wrap relative z-10">
             <div class="hero-top">
-                <div class="hero-photo relative"><img src="dsaini.jpg" class="w-48 h-48 rounded-full border-4 border-[--accent-primary] earth-glow object-cover mx-auto" alt="Dev Shree Saini"><div class="absolute -bottom-2 -right-2 bg-[--bg-secondary] rounded-full p-2 border border-[--text-primary]"><i class="fas fa-satellite text-[--accent-secondary]"></i></div></div>
+                <div class="hero-photo relative"><img src="dsaini.jpg" class="w-48 h-48 rounded-full border-4 border-[--accent-primary] earth-glow object-cover mx-auto" alt="Dev Shree Saini"><div class="hero-badge absolute -bottom-2 -right-2 bg-[--bg-secondary] rounded-full border border-[--text-primary]"><i class="fas fa-satellite text-[--accent-secondary]"></i></div></div>
                 <div class="hero-intro">
                     <h1 class="hero-title">DEV SHREE SAINI</h1>
                     <p data-i18n class="hero-sub font-mono">Earth Observation &middot; Geospatial Machine Learning &middot; ETH Zurich</p>
@@ -157,7 +157,7 @@
             <h2 class="section-heading text-center text-[--accent-primary]"><i class="fas fa-diagram-project mr-2"></i><span data-i18n>SELECTED PROJECTS</span></h2>
             <div class="project-grid">
                 <article class="card proj proj-featured project-card" data-project="avalanche">
-                    <div class="proj-top"><span data-i18n class="project-tag">Natural Hazards</span><span data-i18n class="proj-badge">Ongoing &middot; MSc Thesis</span></div>
+                    <div class="proj-top"><span data-i18n class="project-tag">Natural Hazards</span><span data-i18n class="proj-badge">Ongoing &middot; MSc Thesis</span><div class="proj-logos"><img src="eth.png" alt="ETH Zurich" class="proj-org-logo" width="60" height="28"><img src="slf.svg" alt="WSL-SLF" class="proj-org-logo" width="60" height="28"></div></div>
                     <h3 data-i18n class="proj-title">Avalanche Release Area Mapping with Deep Learning</h3>
                     <p data-i18n class="proj-meta">ETH Zurich &amp; WSL-SLF &middot; Nov 2026 – May 2027</p>
                     <p data-i18n class="proj-desc">Developing a deep learning method to map potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global elevation data and validating against real avalanche observations.</p>
@@ -253,7 +253,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="uzh.svg" alt="University of Zurich logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Research Intern</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">Remote Sensing Laboratories, University of Zurich</p><span data-i18n class="current-role-pill"><i class="fas fa-circle"></i>Current role (20%)</span><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Zurich, Switzerland</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>July 2026 – Present</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="uzh.svg" alt="University of Zurich logo" class="org-logo mr-4" width="68" height="44"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Research Intern</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">Remote Sensing Laboratories, University of Zurich</p><span data-i18n class="current-role-pill"><i class="fas fa-circle"></i>Current role (20%)</span><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Zurich, Switzerland</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>July 2026 – Present</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <p data-i18n class="text-sm mb-3" style="color: var(--text-muted);">ESA-funded BioScale mission concept study for biodiversity monitoring.</p>
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n>Built a Python pipeline linking hyperspectral (CHIME-like) and multispectral (Sentinel-2) imagery for biodiversity monitoring.</li><li data-i18n>Trained and validated machine learning regression transfer functions across sensors and spatial resolutions against satellite data.</li><li data-i18n>Presented the study results at the Swiss Geoscience Meeting, Fribourg (Nov 2026).</li></ul>
@@ -265,7 +265,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="eth.png" alt="ETH Zurich Logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Research Assistant</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">ETH Zurich</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Zurich, Switzerland</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Sept 2025 – Mar 2026</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="eth.png" alt="ETH Zurich Logo" class="org-logo mr-4" width="68" height="44"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Research Assistant</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">ETH Zurich</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Zurich, Switzerland</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Sept 2025 – Mar 2026</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <p data-i18n class="text-sm mb-3" style="color: var(--text-muted);">Within the Space Geodesy research group.</p>
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n>Built Python pipelines to process multi-year GNSS and ERA5 reanalysis data (NetCDF/GRIB) for atmospheric analysis.</li><li data-i18n>Trained deep learning and gradient-boosting models to predict heavy rainfall from atmospheric water vapour.</li><li data-i18n>Scaled the analysis from 1 to 12 years of data across ~5,500 European stations, including quality control and outlier filtering.</li><li data-i18n>Presented the results at the Swiss Geoscience Meeting, Bern (Dec 2025).</li></ul>
@@ -277,7 +277,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="iirs.png" alt="ISRO Logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Spatial Data Analyst Intern</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">IIRS, ISRO</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Dehradun, India</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Jan 2023 – Dec 2023</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="iirs.png" alt="ISRO Logo" class="org-logo mr-4" width="68" height="44"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Spatial Data Analyst Intern</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">IIRS, ISRO</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Dehradun, India</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Jan 2023 – Dec 2023</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <p data-i18n class="text-sm mb-3" style="color: var(--text-muted);">Remote sensing and flood mapping research group.</p>
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n>Developed a U-Net model in PyTorch on Sentinel-1 data for flood detection in monsoon-affected regions.</li><li data-i18n>Integrated four years of gridded rainfall data as additional model input channels.</li><li data-i18n>Tuned training pipelines and hyperparameters, reaching <strong>92% accuracy and 0.70 F1</strong> on held-out data.</li></ul>
@@ -289,7 +289,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="concordia.jpg" alt="Concordia Logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Research Intern</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">Concordia University</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Montreal, Canada</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>June 2022 – Aug 2022</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="concordia.jpg" alt="Concordia Logo" class="org-logo mr-4" width="68" height="44"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Research Intern</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">Concordia University</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Montreal, Canada</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>June 2022 – Aug 2022</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <p data-i18n class="text-sm mb-3" style="color: var(--text-muted);">MITACS Globalink Research Internship.</p>
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n>Designed a geotextile filtration system for wetland discharge water, reducing lake nutrients by 50%.</li><li data-i18n>Conducted water quality analysis supported by remote sensing data.</li><li data-i18n>Co-authored and presented the work at the <strong>CSCE Annual Conference 2023</strong>, Moncton, Canada.</li></ul>
@@ -301,7 +301,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="vit.png" alt="VIT Logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Teaching Assistant</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">VIT Vellore</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Vellore, India</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Sept 2021 – Jan 2023</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="vit.png" alt="VIT Logo" class="org-logo mr-4" width="68" height="44"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">Teaching Assistant</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">VIT Vellore</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Vellore, India</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Sept 2021 – Jan 2023</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <p data-i18n class="text-sm mb-3" style="color: var(--text-muted);">Supported research projects and GIS coursework during my bachelor's degree.</p>
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n>Assisted in <strong>3 PhD research projects</strong> involving geospatial and hydrological modelling.</li><li data-i18n>Mentored ~40 students in QGIS and ArcGIS, covering LULC classification and flood mapping.</li><li data-i18n>Developed course materials and ran workshops on satellite data processing.</li></ul>
@@ -404,7 +404,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="eth.png" alt="ETH Zurich Logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">ETH Zurich</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">MSc in Geomatics Engineering &middot; GPA 5.33/6.0</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Zurich, Switzerland</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Sept 2024 – May 2027</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><div class="org-logo-stack mr-4"><img src="eth.png" alt="ETH Zurich Logo" class="org-logo" width="68" height="44"><img src="slf.svg" alt="WSL-SLF Logo" class="org-logo" width="68" height="44"></div><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">ETH Zurich</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">MSc in Geomatics Engineering &middot; GPA 5.33/6.0</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Zurich, Switzerland</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>Sept 2024 – May 2027</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n><strong>Master's Thesis (ETH &amp; WSL-SLF):</strong> Deep learning for polygon-based potential avalanche release area mapping (supervised by Dr. Yves Bühler and Prof. Dr. Konrad Schindler)</li><li data-i18n><strong>Semester Project 2:</strong> Better maps of plant functional traits, towards planttraits.earth v2</li><li data-i18n><strong>Semester Project 1:</strong> Detection of Heavy Precipitation using GNSS Zenith Wet Delay</li><li data-i18n>Coursework: Deep Learning, Introduction to Machine Learning, Multivariate Statistics and Machine Learning, Space Geodesy, Geospatial Research Methods</li></ul>
                                 <div class="flex flex-wrap mt-4"><span data-i18n class="skill-badge">Deep Learning</span><span data-i18n class="skill-badge">Earth Observation</span><span data-i18n class="skill-badge">Natural Hazards</span><span data-i18n class="skill-badge">Space Geodesy</span></div>
@@ -415,7 +415,7 @@
                 <div class="timeline-item">
                     <div class="card p-8">
                         <div class="flex flex-col md:flex-row md:items-center mb-6">
-                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="vit.png" alt="VIT Logo" class="org-logo mr-4"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">VIT University</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">BTech in Civil Engineering &middot; CGPA 9.33/10.0</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Vellore, India</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>July 2019 – May 2023</span></span></div></div></div>
+                            <div class="flex items-center mb-4 md:mb-0 md:w-1/3"><img src="vit.png" alt="VIT Logo" class="org-logo mr-4" width="68" height="44"><div><h3 data-i18n class="text-xl font-bold" style="color: var(--text-primary);">VIT University</h3><p data-i18n class="text-sm" style="color: var(--text-muted);">BTech in Civil Engineering &middot; CGPA 9.33/10.0</p><div class="exp-meta"><span class="meta-pair"><i class="fas fa-map-marker-alt mr-2 text-[--accent-secondary]"></i><span data-i18n>Vellore, India</span></span><span class="meta-pair"><i class="fas fa-calendar-alt ml-4 mr-2 text-[--accent-secondary]"></i><span data-i18n>July 2019 – May 2023</span></span></div></div></div>
                             <div class="md:w-2/3">
                                 <ul class="list-disc pl-5 space-y-2" style="color: var(--text-secondary);"><li data-i18n><strong>CGPA 9.33/10.0</strong>, ranked 2nd of ~150 students, and named Best Outgoing Student</li><li data-i18n><strong>Thesis:</strong> Flood Risk Analysis using Arc-SWAT in the Dhansiri River Watershed, India</li><li data-i18n>Merit-based scholarship for 3 consecutive years for academic performance</li><li data-i18n>Coursework: Hydrology, GIS and Remote Sensing, Environmental Engineering</li></ul>
                                 <div class="flex flex-wrap mt-4"><span data-i18n class="skill-badge">GIS &amp; Remote Sensing</span><span data-i18n class="skill-badge">Hydrology</span><span data-i18n class="skill-badge">Environmental Eng.</span></div>
@@ -540,7 +540,7 @@
                     <li class="aw-item">
                         <span class="aw-icon"><i class="fas fa-chalkboard-teacher"></i></span>
                         <div class="aw-body">
-                            <div class="aw-head"><h4 data-i18n class="aw-title">Guest Speaker - Fresher Induction</h4><span data-i18n class="aw-meta">VIT Vellore • 2023</span></div>
+                            <div class="aw-head"><h4 data-i18n class="aw-title">Guest Speaker - Fresher Induction</h4><span data-i18n class="aw-meta">VIT Vellore &middot; 2023</span></div>
                             <p data-i18n class="aw-desc">Invited to share my academic path and research experience with incoming civil engineering students during orientation.</p>
                         </div>
                     </li>
@@ -563,10 +563,10 @@
             <h2 class="section-heading section-heading-sm text-center text-[--accent-primary]"><i class="fas fa-compass mr-2"></i><span data-i18n>ABOUT &amp; BEYOND THE WORK</span></h2>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
                 <div class="card p-7">
-                    <div class="flex items-start"><div class="bg-[--accent-primary] p-3 rounded-full mr-4"><i class="fas fa-satellite-dish text-white"></i></div><div><h3 data-i18n class="text-xl font-bold mb-2" style="color: var(--text-primary);">Why This Field</h3><p data-i18n style="color: var(--text-secondary);">Satellite and terrain datasets already contain much of the information needed to track floods, avalanches, and ecosystem change, but most of it stays locked in formats and scripts only specialists use. I enjoy building clear, reliable Python workflows that turn raw geospatial data into usable maps and risk estimates.</p></div></div>
+                    <div class="flex items-start"><div class="about-icon-badge bg-[--accent-primary] text-white"><i class="fas fa-satellite-dish"></i></div><div><h3 data-i18n class="beyond-title" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0.45rem;">Why This Field</h3><p data-i18n class="beyond-note">Satellite and terrain datasets already contain much of the information needed to track floods, avalanches, and ecosystem change, but most of it stays locked in formats and scripts only specialists use. I enjoy building clear, reliable Python workflows that turn raw geospatial data into usable maps and risk estimates.</p></div></div>
                 </div>
                 <div class="card p-7">
-                    <div class="flex items-start"><div class="bg-[--accent-secondary] p-3 rounded-full mr-4 text-black"><i class="fas fa-globe-americas"></i></div><div><h3 data-i18n class="text-xl font-bold mb-2" style="color: var(--text-primary);">Current Focus</h3><p data-i18n style="color: var(--text-secondary);">My work sits at the intersection of Earth observation, natural hazards, and machine learning. Right now I am building deep learning models for avalanche release area mapping with ETH Zurich and WSL-SLF, and developing cross-sensor regression models for hyperspectral biodiversity monitoring at UZH RSL.</p></div></div>
+                    <div class="flex items-start"><div class="about-icon-badge bg-[--accent-secondary] text-black"><i class="fas fa-globe-americas"></i></div><div><h3 data-i18n class="beyond-title" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0.45rem;">Current Focus</h3><p data-i18n class="beyond-note">My work sits at the intersection of Earth observation, natural hazards, and machine learning. Right now I am building deep learning models for avalanche release area mapping with ETH Zurich and WSL-SLF, and developing cross-sensor regression models for hyperspectral biodiversity monitoring at UZH RSL.</p></div></div>
                 </div>
             </div>
 
@@ -649,8 +649,8 @@
 
     <a href="#" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
 
-    <script src="js/i18n.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/globe.js"></script>
+    <script src="js/i18n.js?v=20261215b"></script>
+    <script src="js/main.js?v=20261215b"></script>
+    <script src="js/globe.js?v=20261215b"></script>
 </body>
 </html>
