@@ -8,119 +8,70 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text x='0' y='20' font-size='20'>🛰️</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/project.css?v=20261215">
+    <link rel="stylesheet" href="../css/project.css?v=20261215c">
 </head>
 <body>
     <nav class="pnav">
         <div class="pnav-inner">
             <a href="../index.html#projects" class="pnav-back"><i class="fas fa-arrow-left"></i> Dev Shree Saini</a>
-            <div class="pnav-links">
+            <div class="pnav-right">
                 <span class="pnav-anchors">
                     <a href="#overview">Overview</a> &nbsp;&middot;&nbsp;
                     <a href="#method">Method</a> &nbsp;&middot;&nbsp;
-                    <a href="#validation">Validation</a> &nbsp;&middot;&nbsp;
-                    <a href="#caveats">Caveats</a>
+                    <a href="#evaluation">Evaluation</a>
                 </span>
-                <button type="button" class="ptheme-btn" id="ptheme-toggle"><i class="fas fa-sun"></i><span>Light</span></button>
+                <button type="button" class="ptheme-btn" id="ptheme-toggle"></button>
             </div>
         </div>
     </nav>
 
     <main class="pwrap">
         <header class="phero">
-            <div class="peyebrow">MSc Thesis &middot; ETH Zurich &amp; WSL-SLF &middot; Nov 2026 – May 2027</div>
+            <p class="pmeta-top">MSc Thesis &middot; ETH Zurich &amp; WSL-SLF &middot; Nov 2026 – May 2027</p>
             <h1>Avalanche Release Area Mapping with Deep Learning</h1>
             <p class="phero-sub">Learning to predict potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, and testing transfer to coarser global elevation data.</p>
-            <div class="phero-meta">
+            <div class="phero-byline">
                 <span>Supervised by <strong>Dr. Yves Bühler</strong> (WSL-SLF) &amp; <strong>Prof. Dr. Konrad Schindler</strong> (ETH Zurich, PRS)</span>
                 <span class="phero-logos">
-                    <img src="../eth.png" alt="ETH Zurich" class="phero-logo" width="60" height="30">
-                    <img src="../slf.svg" alt="WSL-SLF" class="phero-logo" width="60" height="30">
+                    <img src="../eth.png" alt="ETH Zurich" class="phero-logo" width="60" height="28">
+                    <img src="../slf.svg" alt="WSL-SLF" class="phero-logo" width="60" height="28">
                 </span>
             </div>
-            <div class="pactions">
-                <a href="#method" class="pbtn pbtn-primary"><i class="fas fa-layer-group"></i> Read Method</a>
-                <a href="index.html" class="pbtn"><i class="fas fa-folder-open"></i> All Projects</a>
+            <div class="plink-bar">
+                <a href="index.html" class="plink"><i class="fas fa-folder-open"></i> All Projects</a>
             </div>
         </header>
 
-        <section class="kpi-strip" aria-label="Project scope">
-            <div class="kpi-card">
-                <div class="kpi-val">Polygons</div>
-                <div class="kpi-label">Object-level PRA output</div>
-                <div class="kpi-note">Individual release-area polygons rather than raw pixel masks</div>
-            </div>
-            <div class="kpi-card">
-                <div class="kpi-val">Multi-RP</div>
-                <div class="kpi-label">Across return periods</div>
-                <div class="kpi-note">Frequent to extreme alpine avalanche scenarios</div>
-            </div>
-            <div class="kpi-card">
-                <div class="kpi-val">DEM Transfer</div>
-                <div class="kpi-label">High-res to global data</div>
-                <div class="kpi-note">Testing generalisation on coarser global elevation models</div>
-            </div>
-        </section>
+        <div class="metric-strip" aria-label="Project scope">
+            <div><div class="m-val">Polygons</div><div class="m-label">Individual PRA objects, not merged masks</div></div>
+            <div><div class="m-val">Multi-RP</div><div class="m-label">Frequent to extreme return periods</div></div>
+            <div><div class="m-val">Global DEM</div><div class="m-label">Transfer from high-res alpine to coarse DEMs</div></div>
+        </div>
 
         <section class="psec" id="overview">
-            <p class="psec-kicker">01 &middot; Overview</p>
-            <h2>Why polygon-level learning matters for avalanche hazard mapping</h2>
-            <div class="tldr-box">
-                <p>Potential avalanche release areas (PRAs) are the starting input for dynamic avalanche simulations and hazard zoning. Operational PRA workflows rely on rule-based terrain criteria (slope, curvature, roughness, forest cover) tuned for specific high-resolution alpine DEMs. They are difficult to adapt to new mountain regions or coarser elevation datasets.</p>
-                <p>In this thesis, I am building a deep learning pipeline in PyTorch that maps PRAs directly as individual polygons from terrain models across return periods, evaluates how well the learned model transfers to coarser global DEMs, and validates predictions against real avalanche observations.</p>
-                <div class="pipeline-line">Pipeline: High-res Alpine DEMs &rarr; Terrain Features &rarr; PyTorch Polygon Model &rarr; Coarse Global DEM Transfer &rarr; Validation vs. Observed Avalanches</div>
-            </div>
+            <h2>Overview</h2>
+            <p>Potential avalanche release areas (PRAs) are the starting input for dynamic avalanche simulations and alpine hazard zoning. Operational PRA workflows rely on rule-based terrain thresholds (slope, curvature, roughness, forest cover) tuned for specific high-resolution alpine DEMs, which makes them hard to adapt to new mountain regions or coarser elevation datasets.</p>
+            <p>In this thesis, I am developing a deep learning pipeline in PyTorch that maps PRAs directly as individual polygons from terrain models across return periods, tests how well the model transfers to coarser global elevation data, and validates predictions against real avalanche observations.</p>
+            <p class="pipeline-inline">High-res Alpine DEMs &rarr; Terrain Features &rarr; PyTorch Polygon Model &rarr; Global DEM Transfer &rarr; Validation vs. Observed Avalanches</p>
         </section>
 
         <section class="psec" id="method">
-            <p class="psec-kicker">02 &middot; Method</p>
-            <h2>Three-stage pipeline</h2>
-            <div class="stage-grid">
-                <div class="stage-card">
-                    <div class="stage-num">STAGE 01</div>
-                    <h3>Terrain &amp; Return-Period Inputs</h3>
-                    <p>Prepare aligned high-resolution digital elevation models, derived topographic layers, and reference PRA polygon inventories across multiple return periods using Rasterio and GeoPandas.</p>
-                </div>
-                <div class="stage-card">
-                    <div class="stage-num">STAGE 02</div>
-                    <h3>Polygon-Level Deep Learning</h3>
-                    <p>Train deep learning architectures in PyTorch to delineate individual release polygons rather than merged binary masks, preserving distinct release zones needed by downstream runout models.</p>
-                </div>
-                <div class="stage-card">
-                    <div class="stage-num">STAGE 03</div>
-                    <h3>Transfer &amp; Field Validation</h3>
-                    <p>Evaluate spatial generalisation on coarser global elevation datasets (where alpine LiDAR is unavailable) and validate predicted release zones against mapped real avalanche observations.</p>
-                </div>
-            </div>
+            <h2>Method</h2>
+            <h3>1. Terrain and return-period preparation</h3>
+            <p>Align high-resolution digital elevation models, derived topographic layers, and reference PRA polygon inventories across multiple return periods using Rasterio and GeoPandas.</p>
+            <h3>2. Polygon-level deep learning</h3>
+            <p>Train PyTorch models to delineate individual release polygons rather than merged binary masks, preserving the separate release zones required by downstream avalanche runout simulations.</p>
+            <h3>3. Transfer to global elevation data</h3>
+            <p>Evaluate spatial generalisation on coarser global DEMs (where high-resolution alpine LiDAR is unavailable) to quantify how much release-area structure can be recovered outside data-rich regions.</p>
         </section>
 
-        <section class="psec" id="validation">
-            <p class="psec-kicker">03 &middot; Evaluation Plan</p>
-            <h2>What this thesis is testing</h2>
-            <div class="finding-list">
-                <div class="finding-card">
-                    <div class="finding-head"><span class="finding-idx">Q1</span><h3>Can a learned model match or improve on rule-based PRA delineation?</h3></div>
-                    <p>Comparing polygon-level precision, recall, and shape quality against operational rule-based PRA workflows across held-out alpine valleys and return periods.</p>
-                </div>
-                <div class="finding-card">
-                    <div class="finding-head"><span class="finding-idx">Q2</span><h3>How much performance holds up on coarser global DEMs?</h3></div>
-                    <p>Measuring degradation when moving from high-resolution Swiss terrain models to globally available coarser DEMs, which is the main bottleneck for data-scarce mountain regions.</p>
-                </div>
-                <div class="finding-card">
-                    <div class="finding-head"><span class="finding-idx">Q3</span><h3>Do predicted polygons align with real avalanche observations?</h3></div>
-                    <p>Cross-checking model outputs against observed avalanche release inventories rather than relying solely on agreement with existing rule-based masks.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="psec" id="caveats">
-            <div class="caveats-box">
-                <p class="caveats-title">Status &amp; Honest Caveats</p>
-                <ul>
-                    <li><strong>Work in progress (Nov 2026 – May 2027):</strong> Quantitative benchmark tables, example polygon maps, and code links will be added here as experiments complete.</li>
-                    <li><strong>Static terrain vs. dynamic snowpack:</strong> PRA mapping identifies where avalanches can release from terrain and return-period assumptions; daily snowpack stability and meteorological triggers remain separate inputs.</li>
-                </ul>
-            </div>
+        <section class="psec" id="evaluation">
+            <h2>Evaluation</h2>
+            <ul>
+                <li><strong>Comparison against operational PRA rules:</strong> Measuring polygon-level precision, recall, and shape quality on held-out alpine valleys across return periods.</li>
+                <li><strong>Coarse DEM transferability:</strong> Testing model performance when moving from high-resolution Swiss terrain models to globally available coarser DEMs.</li>
+                <li><strong>Validation with real observations:</strong> Checking predicted release polygons directly against mapped historical avalanche observations.</li>
+            </ul>
         </section>
     </main>
 
@@ -130,15 +81,15 @@
 
     <script>
         const btn = document.getElementById('ptheme-toggle');
-        if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-theme');
+        if (localStorage.getItem('theme') !== 'light') document.body.classList.add('dark-theme');
         const sync = () => {
-            const light = document.body.classList.contains('light-theme');
-            btn.innerHTML = light ? '<i class="fas fa-moon"></i><span>Dark</span>' : '<i class="fas fa-sun"></i><span>Light</span>';
+            const dark = document.body.classList.contains('dark-theme');
+            btn.innerHTML = dark ? '<i class="fas fa-sun"></i><span>Light</span>' : '<i class="fas fa-moon"></i><span>Dark</span>';
         };
         sync();
         btn.addEventListener('click', () => {
-            document.body.classList.toggle('light-theme');
-            localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark');
+            document.body.classList.toggle('dark-theme');
+            localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light');
             sync();
         });
     </script>

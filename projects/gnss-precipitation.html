@@ -8,138 +8,89 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text x='0' y='20' font-size='20'>🛰️</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/project.css?v=20261215b">
+    <link rel="stylesheet" href="../css/project.css?v=20261215c">
 </head>
 <body>
     <nav class="pnav">
         <div class="pnav-inner">
             <a href="../index.html#projects" class="pnav-back"><i class="fas fa-arrow-left"></i> Dev Shree Saini</a>
-            <div class="pnav-links">
+            <div class="pnav-right">
                 <span class="pnav-anchors">
                     <a href="#interactive-map">Interactive Map</a> &nbsp;&middot;&nbsp;
                     <a href="#overview">Overview</a> &nbsp;&middot;&nbsp;
-                    <a href="#findings">Findings</a> &nbsp;&middot;&nbsp;
-                    <a href="#method">Method</a> &nbsp;&middot;&nbsp;
-                    <a href="#caveats">Caveats</a>
+                    <a href="#results">Results</a> &nbsp;&middot;&nbsp;
+                    <a href="#method">Method</a>
                 </span>
-                <button type="button" class="ptheme-btn" id="ptheme-toggle"><i class="fas fa-sun"></i><span>Light</span></button>
+                <button type="button" class="ptheme-btn" id="ptheme-toggle"></button>
             </div>
         </div>
     </nav>
 
     <main class="pwrap">
         <header class="phero">
-            <div class="peyebrow">ETH Zurich &middot; Semester Project 1 &amp; Space Geodesy RA &middot; 2025 – 2026</div>
+            <p class="pmeta-top">ETH Zurich &middot; Semester Project 1 &amp; Space Geodesy RA &middot; 2025 – 2026</p>
             <h1>Heavy Precipitation Detection from GNSS Zenith Wet Delay</h1>
             <p class="phero-sub">Using tropospheric signal delay from European GNSS stations as a physical proxy for atmospheric water vapour to detect short-term heavy rainfall, scaled from 1 year to 12 years across ~5,500 stations.</p>
-            <div class="phero-meta">
+            <div class="phero-byline">
                 <span>Space Geodesy Group, ETH Zurich &middot; Presented at Swiss Geoscience Meeting, Bern (Dec 2025)</span>
                 <span class="phero-logos">
-                    <img src="../eth.png" alt="ETH Zurich" class="phero-logo" width="60" height="30">
+                    <img src="../eth.png" alt="ETH Zurich" class="phero-logo" width="60" height="28">
                 </span>
             </div>
-            <div class="pactions">
-                <a href="#interactive-map" class="pbtn pbtn-primary"><i class="fas fa-map-marked-alt"></i> Explore Station Map</a>
-                <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/740422" target="_blank" rel="noopener" class="pbtn"><i class="fas fa-file-pdf"></i> ETH Report</a>
-                <a href="https://github.com/devam29/gnss_map_visualization" target="_blank" rel="noopener" class="pbtn"><i class="fab fa-github"></i> Map Repo</a>
-                <a href="index.html" class="pbtn"><i class="fas fa-folder-open"></i> All Projects</a>
+            <div class="plink-bar">
+                <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/740422" target="_blank" rel="noopener" class="plink"><i class="fas fa-file-pdf"></i> ETH Report</a>
+                <a href="https://devam29.github.io/gnss_map_visualization/" target="_blank" rel="noopener" class="plink"><i class="fas fa-map-marked-alt"></i> Fullscreen Map</a>
+                <a href="https://github.com/devam29/gnss_map_visualization" target="_blank" rel="noopener" class="plink"><i class="fab fa-github"></i> Map Repo</a>
+                <a href="index.html" class="plink"><i class="fas fa-folder-open"></i> All Projects</a>
             </div>
         </header>
 
-        <section class="kpi-strip" aria-label="Key metrics">
-            <div class="kpi-card">
-                <div class="kpi-val">0.70 F1</div>
-                <div class="kpi-label">Best model (LSTM)</div>
-                <div class="kpi-note">Outperformed XGBoost and baselines on identical train/test splits</div>
-            </div>
-            <div class="kpi-card">
-                <div class="kpi-val">~5,500</div>
-                <div class="kpi-label">European GNSS stations</div>
-                <div class="kpi-note">Scaled from ~3,200 stations in the semester project</div>
-            </div>
-            <div class="kpi-card">
-                <div class="kpi-val">12 years</div>
-                <div class="kpi-label">Multi-year archive</div>
-                <div class="kpi-note">GNSS ZWD aligned with ERA5 reanalysis (NetCDF/GRIB)</div>
-            </div>
-        </section>
+        <div class="metric-strip" aria-label="Key metrics">
+            <div><div class="m-val">0.70 F1</div><div class="m-label">Best model (LSTM)</div></div>
+            <div><div class="m-val">~5,500</div><div class="m-label">European GNSS stations</div></div>
+            <div><div class="m-val">12 years</div><div class="m-label">GNSS ZWD + ERA5 archive</div></div>
+        </div>
 
-        <section class="psec" id="interactive-map">
-            <p class="psec-kicker">Interactive Explorer &middot; 517 European Test Stations</p>
-            <h2>Click any station to compare ERA5 rainfall vs. LSTM, U-Net &amp; XGBoost</h2>
+        <section class="wide-figure" id="interactive-map" aria-label="Interactive European GNSS Station Explorer">
             <div class="demo-shell">
                 <div class="demo-bar">
-                    <span><strong>Live Station Map</strong> &middot; Filter by F1 / TFR / FFR or search a station ID, then click any marker to inspect its time series.</span>
+                    <span><strong>Interactive Station Explorer (517 test stations)</strong> &middot; Filter by F1 / TFR / FFR, use Quick Inspect, or click any station to compare ERA5 rainfall against LSTM, U-Net, and XGBoost.</span>
                     <a href="https://devam29.github.io/gnss_map_visualization/" target="_blank" rel="noopener">Open Fullscreen <i class="fas fa-external-link-alt"></i></a>
                 </div>
-                <iframe class="demo-frame" src="https://devam29.github.io/gnss_map_visualization/" title="Interactive European GNSS Station Heavy-Precipitation Map" loading="lazy"></iframe>
+                <iframe class="demo-frame" src="https://devam29.github.io/gnss_map_visualization/" title="Interactive European GNSS Station Heavy-Precipitation Explorer" loading="lazy"></iframe>
             </div>
         </section>
 
         <section class="psec" id="overview">
-            <p class="psec-kicker">01 &middot; Overview</p>
-            <h2>Turning GNSS signal delay into a rainfall warning signal</h2>
-            <div class="tldr-box">
-                <p>Short-term heavy-precipitation warnings need atmospheric moisture signals that update faster and at higher station density than reanalysis products alone. Every GNSS receiver continuously measures Zenith Wet Delay (ZWD), which tracks integrated water vapour overhead.</p>
-                <p>I built Python pipelines to ingest, quality-control, and align multi-year GNSS ZWD time series with ERA5 meteorological reanalysis (NetCDF/GRIB), then benchmarked sequence and tree-based models on extreme-rainfall detection. After the semester project, I continued as a Research Assistant in the Space Geodesy group to scale the workflow to 12 years across ~5,500 European stations.</p>
-                <div class="pipeline-line">Pipeline: GNSS ZWD + ERA5 (NetCDF/GRIB) &rarr; QC &amp; Outlier Filtering &rarr; Temporal Windows &rarr; LSTM / XGBoost Benchmark &rarr; Heavy-Rainfall Detection</div>
-            </div>
+            <h2>Overview</h2>
+            <p>Short-term heavy-precipitation warnings need atmospheric moisture signals that update faster and at higher station density than reanalysis products alone. Ground GNSS receivers continuously measure Zenith Wet Delay (ZWD), which tracks integrated atmospheric water vapour overhead.</p>
+            <p>I built Python pipelines to ingest, quality-control, and align multi-year GNSS ZWD time series with ERA5 meteorological reanalysis (NetCDF/GRIB), then benchmarked sequence and tree-based models on heavy-rainfall detection. Following the semester project, I continued as a Research Assistant in the Space Geodesy group to scale the workflow to 12 years across ~5,500 European stations.</p>
+            <p class="pipeline-inline">GNSS ZWD + ERA5 (NetCDF/GRIB) &rarr; QC &amp; Outlier Filtering &rarr; Temporal Windows &rarr; LSTM / U-Net / XGBoost &rarr; Heavy-Rainfall Detection</p>
         </section>
 
-        <section class="psec" id="findings">
-            <p class="psec-kicker">02 &middot; Key Takeaways</p>
-            <h2>What held up at continental scale</h2>
-            <div class="finding-list">
-                <div class="finding-card">
-                    <div class="finding-head"><span class="finding-idx">01</span><h3>Sequence modelling (LSTM) beat tabular baselines at F1 0.70</h3></div>
-                    <p>Under identical spatial/temporal train-test splits, LSTM captured the pre-event moisture build-up and rapid ZWD drop associated with convective heavy rainfall better than static-window XGBoost and other tested architectures.</p>
-                    <table class="ptable">
-                        <thead>
-                            <tr><th>Scope</th><th>Stations</th><th>Duration</th><th>Top Result</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Semester Project 1 (ETH)</td><td class="mono">~3,200</td><td class="mono">1 year</td><td class="hi">LSTM F1 0.70</td></tr>
-                            <tr><td>Space Geodesy RA Extension</td><td class="mono">~5,500</td><td class="mono">12 years</td><td class="mono">Full QC + SGM Bern 2025</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="finding-card">
-                    <div class="finding-head"><span class="finding-idx">02</span><h3>Data quality control mattered more than adding model complexity</h3></div>
-                    <p>Scaling from 1 to 12 years exposed station outages, receiver jumps, and timestamp mismatches between GNSS and ERA5 grids. Building automated quality control and outlier filtering drove more reliable gains than architecture tuning alone.</p>
-                </div>
-            </div>
+        <section class="psec" id="results">
+            <h2>Results</h2>
+            <p>Under identical spatial and temporal train/test splits, the PyTorch LSTM captured the pre-event moisture build-up and rapid ZWD drop better than static-window XGBoost and other tested baselines, reaching the highest overall F1 score (<strong>0.70</strong>).</p>
+            <p>Scaling from 1 to 12 years exposed station outages, receiver jumps, and timestamp mismatches between GNSS and ERA5 grids. Building automated quality control and outlier filtering produced the largest gains in reliability across the continental dataset.</p>
+            <table class="ptable">
+                <thead>
+                    <tr><th>Phase</th><th>Stations</th><th>Duration</th><th>Outcome</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Semester Project 1 (ETH)</td><td class="mono">~3,200</td><td class="mono">1 year</td><td class="mono">LSTM best (F1 0.70)</td></tr>
+                    <tr><td>Space Geodesy RA Extension</td><td class="mono">~5,500</td><td class="mono">12 years</td><td class="mono">Full QC + SGM Bern 2025</td></tr>
+                </tbody>
+            </table>
         </section>
 
         <section class="psec" id="method">
-            <p class="psec-kicker">03 &middot; Method</p>
-            <h2>Three-stage pipeline</h2>
-            <div class="stage-grid">
-                <div class="stage-card">
-                    <div class="stage-num">STAGE 01</div>
-                    <h3>Ingestion &amp; QC</h3>
-                    <p>Parsed multi-year GNSS ZWD and ERA5 NetCDF/GRIB archives in Python (NumPy, Pandas, xarray), filtering missing epochs, station anomalies, and extreme sensor spikes.</p>
-                </div>
-                <div class="stage-card">
-                    <div class="stage-num">STAGE 02</div>
-                    <h3>Controlled Benchmarking</h3>
-                    <p>Trained PyTorch LSTM, XGBoost, and baseline models under identical train/validation/test splits to evaluate heavy-precipitation detection under severe class imbalance.</p>
-                </div>
-                <div class="stage-card">
-                    <div class="stage-num">STAGE 03</div>
-                    <h3>Continental Scaling</h3>
-                    <p>Extended processing from ~3,200 stations (1 year) to ~5,500 European stations (12 years) and presented findings at the Swiss Geoscience Meeting in Bern (Dec 2025).</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="psec" id="caveats">
-            <div class="caveats-box">
-                <p class="caveats-title">Honest Caveats</p>
-                <ul>
-                    <li><strong>Severe class imbalance:</strong> Heavy precipitation events are rare; accuracy is misleading, which is why evaluation focused on precision-recall balance (F1) rather than raw accuracy.</li>
-                    <li><strong>ERA5 grid-to-point mismatch:</strong> Matching point GNSS stations against gridded ERA5 precipitation labels smooths very localised convective cells, setting a practical ceiling on point-level recall.</li>
-                </ul>
-            </div>
+            <h2>Method</h2>
+            <h3>1. Ingestion and quality control</h3>
+            <p>Parsed multi-year GNSS ZWD and ERA5 NetCDF/GRIB archives in Python (NumPy, Pandas, xarray), filtering missing epochs, station anomalies, and sensor spikes.</p>
+            <h3>2. Controlled model benchmarking</h3>
+            <p>Evaluated PyTorch LSTM, 1D U-Net, XGBoost, and baselines under identical train/validation/test splits to measure precision-recall balance under severe class imbalance.</p>
+            <h3>3. Continental scaling</h3>
+            <p>Scaled the pipeline from ~3,200 stations (1 year) to ~5,500 European stations (12 years) and presented results at the Swiss Geoscience Meeting in Bern (Dec 2025).</p>
         </section>
     </main>
 
@@ -149,15 +100,15 @@
 
     <script>
         const btn = document.getElementById('ptheme-toggle');
-        if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-theme');
+        if (localStorage.getItem('theme') !== 'light') document.body.classList.add('dark-theme');
         const sync = () => {
-            const light = document.body.classList.contains('light-theme');
-            btn.innerHTML = light ? '<i class="fas fa-moon"></i><span>Dark</span>' : '<i class="fas fa-sun"></i><span>Light</span>';
+            const dark = document.body.classList.contains('dark-theme');
+            btn.innerHTML = dark ? '<i class="fas fa-sun"></i><span>Light</span>' : '<i class="fas fa-moon"></i><span>Dark</span>';
         };
         sync();
         btn.addEventListener('click', () => {
-            document.body.classList.toggle('light-theme');
-            localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark');
+            document.body.classList.toggle('dark-theme');
+            localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light');
             sync();
         });
     </script>
