@@ -572,9 +572,9 @@ const I18N_DICT = {
     [`Short notes on geospatial machine learning, Earth observation pipelines, and what breaks when you scale them, from GNSS time series to radar and hyperspectral imagery.`]: [
         `Kurze Notizen zu maschinellem Lernen für Geodaten, Erdbeobachtungs-Pipelines und dazu, was beim Skalieren schiefgeht, von GNSS-Zeitreihen bis zu Radar- und Hyperspektralbildern.`,
         `Courtes notes sur l'apprentissage automatique géospatial, les chaînes de traitement en observation de la Terre et ce qui casse lors du passage à l'échelle, des séries temporelles GNSS à l'imagerie radar et hyperspectrale.`],
-    [`Graduating from ETH Zurich in May 2027. Happy to connect about entry-level roles, 6-month internships in Switzerland, or Earth observation and natural hazards work.`]: [
-        `Abschluss an der ETH Zürich im Mai 2027. Ich freue mich über den Austausch zu Einstiegsstellen, 6-monatigen Praktika in der Schweiz oder Projekten in Erdbeobachtung und Naturgefahren.`,
-        `Diplômé de l'ETH Zurich en mai 2027. Ravi d'échanger au sujet de postes juniors, de stages de 6 mois en Suisse ou de projets en observation de la Terre et risques naturels.`],
+    [`Graduating from ETH Zurich in May 2027. Happy to connect about entry-level roles, internships in Switzerland, or Earth observation and natural hazards work.`]: [
+        `Abschluss an der ETH Zürich im Mai 2027. Ich freue mich über den Austausch zu Einstiegsstellen, Praktika in der Schweiz oder Projekten in Erdbeobachtung und Naturgefahren.`,
+        `Diplômé de l'ETH Zurich en mai 2027. Ravi d'échanger au sujet de postes juniors, de stages en Suisse ou de projets en observation de la Terre et risques naturels.`],
     [`Last updated December 2026 · © 2026 Dev Shree Saini`]: [`Zuletzt aktualisiert: Dezember 2026 · © 2026 Dev Shree Saini`, `Dernière mise à jour : décembre 2026 · © 2026 Dev Shree Saini`],
     [`MSc Thesis · Ongoing`]: [`Masterarbeit · Laufend`, `Mémoire de master · En cours`],
     [`IEEE TGRS · Co-author`]: [`IEEE TGRS · Mitautor`, `IEEE TGRS · Co-auteur`],
