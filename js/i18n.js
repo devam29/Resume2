@@ -597,9 +597,7 @@ const I18N_DICT = {
     [`Extended planttraits.earth with CNN, Multi-Task Learning, and Mixture-of-Experts models mapping 37 plant functional traits globally at 1 km and 22 km from 150-channel EO data and GBIF/sPlot records.`]: [
         `Erweiterung von <code>planttraits.earth</code> mit CNN-, Multi-Task-Learning- und Mixture-of-Experts-Modellen zur globalen Kartierung von <strong>37 funktionellen Pflanzenmerkmalen</strong> mit <strong>1 km und 22 km</strong> Auflösung aus 150-kanaligen EO-Daten und GBIF/sPlot-Daten.`,
         `Extension de <code>planttraits.earth</code> avec des modèles CNN, multi-tâches et à mélange d'experts cartographiant <strong>37 traits fonctionnels des plantes</strong> à l'échelle mondiale à <strong>1 km et 22 km</strong> à partir de données EO à 150 canaux et de relevés GBIF/sPlot.`],
-    [`More & earlier projects (ISRO Sentinel-1 SAR flood detection, BTech Arc-SWAT hydrology, GIS)`]: [
-        `Weitere & frühere Projekte (ISRO Sentinel-1-SAR-Hochwassererkennung, BTech Arc-SWAT-Hydrologie, GIS)`,
-        `Autres projets et travaux antérieurs (détection d'inondations SAR Sentinel-1 à l'ISRO, hydrologie Arc-SWAT, SIG)`],
+    [`More Projects`]: [`Weitere Projekte`, `Autres projets`],
 };
 
 // Identical in every language: names, tools, paper titles, journals, institutions.

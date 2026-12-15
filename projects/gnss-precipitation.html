@@ -8,7 +8,7 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text x='0' y='20' font-size='20'>🛰️</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/project.css?v=20261215">
+    <link rel="stylesheet" href="../css/project.css?v=20261215b">
 </head>
 <body>
     <nav class="pnav">
@@ -16,6 +16,7 @@
             <a href="../index.html#projects" class="pnav-back"><i class="fas fa-arrow-left"></i> Dev Shree Saini</a>
             <div class="pnav-links">
                 <span class="pnav-anchors">
+                    <a href="#interactive-map">Interactive Map</a> &nbsp;&middot;&nbsp;
                     <a href="#overview">Overview</a> &nbsp;&middot;&nbsp;
                     <a href="#findings">Findings</a> &nbsp;&middot;&nbsp;
                     <a href="#method">Method</a> &nbsp;&middot;&nbsp;
@@ -38,7 +39,9 @@
                 </span>
             </div>
             <div class="pactions">
-                <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/740422" target="_blank" rel="noopener" class="pbtn pbtn-primary"><i class="fas fa-file-pdf"></i> Read ETH Report</a>
+                <a href="#interactive-map" class="pbtn pbtn-primary"><i class="fas fa-map-marked-alt"></i> Explore Station Map</a>
+                <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/740422" target="_blank" rel="noopener" class="pbtn"><i class="fas fa-file-pdf"></i> ETH Report</a>
+                <a href="https://github.com/devam29/gnss_map_visualization" target="_blank" rel="noopener" class="pbtn"><i class="fab fa-github"></i> Map Repo</a>
                 <a href="index.html" class="pbtn"><i class="fas fa-folder-open"></i> All Projects</a>
             </div>
         </header>
@@ -58,6 +61,18 @@
                 <div class="kpi-val">12 years</div>
                 <div class="kpi-label">Multi-year archive</div>
                 <div class="kpi-note">GNSS ZWD aligned with ERA5 reanalysis (NetCDF/GRIB)</div>
+            </div>
+        </section>
+
+        <section class="psec" id="interactive-map">
+            <p class="psec-kicker">Interactive Explorer &middot; 517 European Test Stations</p>
+            <h2>Click any station to compare ERA5 rainfall vs. LSTM, U-Net &amp; XGBoost</h2>
+            <div class="demo-shell">
+                <div class="demo-bar">
+                    <span><strong>Live Station Map</strong> &middot; Filter by F1 / TFR / FFR or search a station ID, then click any marker to inspect its time series.</span>
+                    <a href="https://devam29.github.io/gnss_map_visualization/" target="_blank" rel="noopener">Open Fullscreen <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <iframe class="demo-frame" src="https://devam29.github.io/gnss_map_visualization/" title="Interactive European GNSS Station Heavy-Precipitation Map" loading="lazy"></iframe>
             </div>
         </section>
 
