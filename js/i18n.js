@@ -474,11 +474,115 @@ const I18N_DICT = {
     [`5 posts`]: [`5 Beiträge`, `5 articles`],
     [`Notes on geospatial machine learning, Earth observation pipelines and what actually breaks when you scale them — from GNSS time series to hyperspectral imagery.`]: [`Notizen zu maschinellem Lernen für Geodaten, Erdbeobachtungs-Pipelines und dazu, was beim Skalieren tatsächlich schiefgeht – von GNSS-Zeitreihen bis zu Hyperspektralbildern.`, `Notes sur l'apprentissage automatique géospatial, les chaînes de traitement en observation de la Terre et ce qui casse vraiment quand on les met à l'échelle — des séries temporelles GNSS à l'imagerie hyperspectrale.`],
     [`Browse all posts`]: [`Alle Beiträge durchsuchen`, `Parcourir tous les articles`],
+
+    // ---------- Dec 2026 refresh ----------
+    [`Download CV`]: [`Lebenslauf herunterladen`, `Télécharger le CV`],
+    [`Graduating May 2027`]: [`Abschluss im Mai 2027`, `Diplôme prévu en mai 2027`],
+    [`MSc Thesis, ETH & WSL-SLF`]: [`Masterarbeit, ETH & WSL-SLF`, `Mémoire de master, ETH et WSL-SLF`],
+    [`Deep learning for avalanche release mapping`]: [`Deep Learning für Lawinenanrissgebiete`, `Apprentissage profond pour la cartographie des zones de départ d'avalanches`],
+    [`Research Intern, RSL (UZH)`]: [`Forschungspraktikant, RSL (UZH)`, `Stagiaire de recherche, RSL (UZH)`],
+    [`ESA-funded BioScale study (20%)`]: [`ESA-finanzierte BioScale-Studie (20 %)`, `Étude BioScale financée par l'ESA (20 %)`],
+    [`Open to (from May 2027)`]: [`Offen ab Mai 2027`, `Disponible dès mai 2027`],
+    [`Graduate roles & 6-month internships in Switzerland (EO, GeoAI, NatCat)`]: [`Einstiegsstellen & 6-monatige Praktika in der Schweiz (EO, GeoAI, NatCat)`, `Postes juniors et stages de 6 mois en Suisse (EO, GeoAI, NatCat)`],
+    [`MSc student in Geomatics Engineering at ETH Zurich, writing my Master's thesis with ETH Zurich and WSL-SLF on deep learning for avalanche hazard mapping. I also work part-time as a Research Intern at the Remote Sensing Laboratories (UZH) on an ESA-funded biodiversity monitoring study. My work focuses on Python pipelines, satellite and terrain data, and machine learning for natural hazards and environmental monitoring.`]: [
+        `Masterstudent der Geomatik an der ETH Zürich. In meiner Masterarbeit an der ETH Zürich und am WSL-SLF entwickle ich Deep-Learning-Verfahren zur Kartierung von Lawinengefahren. Daneben arbeite ich in Teilzeit als Forschungspraktikant an den Remote Sensing Laboratories (UZH) in einer ESA-finanzierten Studie zum Biodiversitätsmonitoring. Mein Fokus liegt auf Python-Pipelines, Satelliten- und Geländedaten sowie maschinellem Lernen für Naturgefahren und Umweltmonitoring.`,
+        `Étudiant en master de géomatique à l'ETH Zurich, je réalise mon mémoire de master avec l'ETH Zurich et le WSL-SLF sur l'apprentissage profond pour la cartographie du danger d'avalanche. Je travaille aussi à temps partiel comme stagiaire de recherche aux Remote Sensing Laboratories (UZH) sur une étude de suivi de la biodiversité financée par l'ESA. Mon travail porte sur les pipelines Python, les données satellitaires et de terrain, et l'apprentissage automatique pour les risques naturels et la surveillance environnementale.`],
+    [`SELECTED PROJECTS`]: [`AUSGEWÄHLTE PROJEKTE`, `PROJETS SÉLECTIONNÉS`],
+    [`Natural Hazards`]: [`Naturgefahren`, `Risques naturels`],
+    [`Ongoing · MSc Thesis`]: [`Laufend · Masterarbeit`, `En cours · Mémoire de master`],
+    [`Avalanche Release Area Mapping with Deep Learning`]: [`Kartierung von Lawinenanrissgebieten mit Deep Learning`, `Cartographie des zones de départ d'avalanches par apprentissage profond`],
+    [`ETH Zurich & WSL-SLF · Nov 2026 – May 2027`]: [`ETH Zürich & WSL-SLF · Nov. 2026 – Mai 2027`, `ETH Zurich et WSL-SLF · nov. 2026 – mai 2027`],
+    [`ETH Zurich & WSL-SLF • Master's Thesis (Nov 2026 – May 2027)`]: [`ETH Zürich & WSL-SLF • Masterarbeit (Nov. 2026 – Mai 2027)`, `ETH Zurich et WSL-SLF • Mémoire de master (nov. 2026 – mai 2027)`],
+    [`Developing a deep learning method to map potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global elevation data and validating against real avalanche observations.`]: [
+        `Entwicklung einer Deep-Learning-Methode zur Kartierung potenzieller Lawinenanrissgebiete (PRAs) als einzelne Polygone aus hochauflösenden Geländemodellen über verschiedene Wiederkehrperioden, mit Prüfung der Übertragbarkeit auf gröbere globale Höhendaten und Validierung anhand realer Lawinenbeobachtungen.`,
+        `Développement d'une méthode d'apprentissage profond pour cartographier les zones potentielles de départ d'avalanches (PRA) sous forme de polygones individuels à partir de modèles de terrain haute résolution selon plusieurs périodes de retour, en testant le transfert vers des données d'élévation globales plus grossières et en validant avec des observations réelles d'avalanches.`],
+    [`Developing a deep learning method to map potential avalanche release areas (PRAs) as individual polygons from high-resolution terrain models across return periods, testing transfer to coarser global elevation data and validating against observed avalanche records.`]: [
+        `Entwicklung einer Deep-Learning-Methode zur Kartierung potenzieller Lawinenanrissgebiete (PRAs) als einzelne Polygone aus hochauflösenden Geländemodellen über verschiedene Wiederkehrperioden, mit Prüfung der Übertragbarkeit auf gröbere globale Höhendaten und Validierung anhand beobachteter Lawinendaten.`,
+        `Développement d'une méthode d'apprentissage profond pour cartographier les zones potentielles de départ d'avalanches (PRA) sous forme de polygones individuels à partir de modèles de terrain haute résolution selon plusieurs périodes de retour, en testant le transfert vers des données d'élévation globales plus grossières et en validant avec des observations d'avalanches.`],
+    [`Polygon-level PRA mapping`]: [`Polygonbasierte PRA-Kartierung`, `Cartographie PRA par polygones`],
+    [`High-res & global DEM transfer`]: [`Übertrag auf globale Höhenmodelle`, `Transfert vers MNT globaux`],
+    [`Supervised by Dr. Yves Bühler & Prof. Konrad Schindler`]: [`Betreut von Dr. Yves Bühler & Prof. Konrad Schindler`, `Encadré par Dr Yves Bühler et Prof. Konrad Schindler`],
+    [`Existing potential avalanche release area workflows rely on rule-based terrain thresholds and manual tuning, which are hard to transfer across regions or coarser elevation datasets.`]: [
+        `Bestehende Verfahren für Lawinenanrissgebiete beruhen auf regelbasierten Geländeschwellen und manueller Feinabstimmung, die sich schwer auf andere Regionen oder gröbere Höhendaten übertragen lassen.`,
+        `Les approches existantes pour les zones de départ d'avalanches reposent sur des seuils topographiques à règles fixes et des réglages manuels, difficiles à transférer d'une région à l'autre ou vers des données d'élévation plus grossières.`],
+    [`Building a PyTorch deep learning pipeline to predict individual PRA polygons directly from high-resolution digital elevation models across return periods, and testing transferability to coarser global DEMs.`]: [
+        `Aufbau einer PyTorch-Deep-Learning-Pipeline zur direkten Vorhersage einzelner PRA-Polygone aus hochauflösenden digitalen Höhenmodellen über verschiedene Wiederkehrperioden sowie Prüfung der Übertragbarkeit auf gröbere globale Höhenmodelle.`,
+        `Développement d'une chaîne d'apprentissage profond en PyTorch pour prédire des polygones PRA individuels directement à partir de modèles numériques de terrain haute résolution selon plusieurs périodes de retour, et évaluation du transfert vers des MNT globaux plus grossiers.`],
+    [`Ongoing MSc thesis at ETH Zurich and WSL-SLF (Nov 2026 – May 2027), supervised by Dr. Yves Bühler (SLF) and Prof. Dr. Konrad Schindler (ETH) and validated against real avalanche observations.`]: [
+        `Laufende Masterarbeit an der ETH Zürich und am WSL-SLF (Nov. 2026 – Mai 2027), betreut von Dr. Yves Bühler (SLF) und Prof. Dr. Konrad Schindler (ETH), validiert anhand realer Lawinenbeobachtungen.`,
+        `Mémoire de master en cours à l'ETH Zurich et au WSL-SLF (nov. 2026 – mai 2027), encadré par Dr Yves Bühler (SLF) et Prof. Dr Konrad Schindler (ETH), validé sur des observations réelles d'avalanches.`],
+    [`Mapping potential avalanche release areas (PRAs) as individual polygons rather than pixel masks`]: [`Kartierung potenzieller Lawinenanrissgebiete (PRAs) als einzelne Polygone statt Pixelmasken`, `Cartographie des zones de départ d'avalanches (PRA) en polygones individuels plutôt qu'en masques de pixels`],
+    [`Training on high-resolution alpine terrain models across multiple return periods`]: [`Training auf hochauflösenden alpinen Geländemodellen über mehrere Wiederkehrperioden`, `Entraînement sur des modèles de terrain alpins haute résolution pour plusieurs périodes de retour`],
+    [`Evaluating model transfer to coarser global elevation datasets`]: [`Bewertung der Modellübertragbarkeit auf gröbere globale Höhendatensätze`, `Évaluation du transfert du modèle vers des jeux de données d'élévation globaux plus grossiers`],
+    [`Validating predictions against real avalanche observations`]: [`Validierung der Vorhersagen anhand realer Lawinenbeobachtungen`, `Validation des prédictions sur des observations réelles d'avalanches`],
+    [`Supervised by Dr. Yves Bühler (WSL-SLF) and Prof. Dr. Konrad Schindler (ETH Zurich)`]: [`Betreut von Dr. Yves Bühler (WSL-SLF) und Prof. Dr. Konrad Schindler (ETH Zürich)`, `Encadré par Dr Yves Bühler (WSL-SLF) et Prof. Dr Konrad Schindler (ETH Zurich)`],
+    [`Nov 2026`]: [`Nov. 2026`, `nov. 2026`],
+    [`Started my Master's thesis with ETH Zurich and WSL-SLF on deep learning for polygon-based avalanche release area mapping.`]: [
+        `Start meiner Masterarbeit an der <strong>ETH Zürich und am WSL-SLF</strong> zu Deep Learning für polygonbasierte Lawinenanrissgebiete.`,
+        `Début de mon mémoire de master avec l'<strong>ETH Zurich et le WSL-SLF</strong> sur l'apprentissage profond pour la cartographie par polygones des zones de départ d'avalanches.`],
+    [`Presented hyperspectral-to-multispectral transfer function results for the ESA BioScale study at the Swiss Geoscience Meeting, Fribourg.`]: [
+        `Präsentation von Ergebnissen zur hyperspektral-zu-multispektralen Transferfunktion für die ESA-BioScale-Studie am <strong>Swiss Geoscience Meeting</strong> in Freiburg.`,
+        `Présentation des résultats sur la fonction de transfert hyperspectral vers multispectral pour l'étude ESA BioScale au <strong>Swiss Geoscience Meeting</strong>, à Fribourg.`],
+    [`Started as a Research Intern at the Remote Sensing Laboratories, University of Zurich, on the ESA-funded BioScale biodiversity monitoring study.`]: [
+        `Start als Forschungspraktikant an den <strong>Remote Sensing Laboratories der Universität Zürich</strong> in der ESA-finanzierten BioScale-Studie zum Biodiversitätsmonitoring.`,
+        `Début d'un stage de recherche aux <strong>Remote Sensing Laboratories de l'Université de Zurich</strong>, sur l'étude de suivi de la biodiversité BioScale financée par l'ESA.`],
+    [`Current role (20%)`]: [`Aktuelle Stelle (20 %)`, `Poste actuel (20 %)`],
+    [`ESA-funded BioScale mission concept study for biodiversity monitoring.`]: [`ESA-finanzierte BioScale-Missionskonzeptstudie zum Biodiversitätsmonitoring.`, `Étude de concept de mission BioScale financée par l'ESA pour le suivi de la biodiversité.`],
+    [`Built a Python pipeline linking hyperspectral (CHIME-like) and multispectral (Sentinel-2) imagery for biodiversity monitoring.`]: [`Aufbau einer Python-Pipeline zur Verknüpfung hyperspektraler (CHIME-ähnlicher) und multispektraler (Sentinel-2) Bilder für das Biodiversitätsmonitoring.`, `Développement d'une chaîne Python reliant imagerie hyperspectrale (type CHIME) et multispectrale (Sentinel-2) pour le suivi de la biodiversité.`],
+    [`Trained and validated machine learning regression transfer functions across sensors and spatial resolutions against satellite data.`]: [`Training und Validierung von ML-Regressions-Transferfunktionen über verschiedene Sensoren und räumliche Auflösungen anhand von Satellitendaten.`, `Entraînement et validation de fonctions de transfert par régression ML entre capteurs et résolutions spatiales sur des données satellitaires.`],
+    [`Presented the study results at the Swiss Geoscience Meeting, Fribourg (Nov 2026).`]: [`Präsentation der Studienergebnisse am Swiss Geoscience Meeting in Freiburg (Nov. 2026).`, `Présentation des résultats de l'étude au Swiss Geoscience Meeting, à Fribourg (nov. 2026).`],
+    [`Within the Space Geodesy research group.`]: [`In der Forschungsgruppe für Weltraumgeodäsie.`, `Au sein du groupe de recherche en géodésie spatiale.`],
+    [`Trained deep learning and gradient-boosting models to predict heavy rainfall from atmospheric water vapour.`]: [`Training von Deep-Learning- und Gradient-Boosting-Modellen zur Vorhersage von Starkregen aus atmosphärischem Wasserdampf.`, `Entraînement de modèles d'apprentissage profond et de gradient boosting pour prédire les fortes pluies à partir de la vapeur d'eau atmosphérique.`],
+    [`Scaled the analysis from 1 to 12 years of data across ~5,500 European stations, including quality control and outlier filtering.`]: [`Ausweitung der Analyse von 1 auf 12 Jahre über rund 5500 europäische Stationen, inklusive Qualitätskontrolle und Ausreisserfilterung.`, `Extension de l'analyse de 1 à 12 ans sur ~5 500 stations européennes, avec contrôle qualité et filtrage des valeurs aberrantes.`],
+    [`Remote sensing and flood mapping research group.`]: [`Forschungsgruppe für Fernerkundung und Hochwasserkartierung.`, `Groupe de recherche en télédétection et cartographie des inondations.`],
+    [`Supported research projects and GIS coursework during my bachelor's degree.`]: [`Unterstützung von Forschungsprojekten und GIS-Lehrveranstaltungen während meines Bachelorstudiums.`, `Appui à des projets de recherche et à des cours de SIG durant ma licence.`],
+    [`Hydrology & Hazards`]: [`Hydrologie & Naturgefahren`, `Hydrologie et risques naturels`],
+    [`Avalanche PRAs, Flood Risk, HEC-RAS, SWAT`]: [`Lawinen-PRAs, Hochwasserrisiko, HEC-RAS, SWAT`, `PRA d'avalanches, risque d'inondation, HEC-RAS, SWAT`],
+    [`Spatial Pipelines, Multi-sensor Processing, Scientific Writing`]: [`Räumliche Pipelines, Multisensor-Verarbeitung, wissenschaftliches Schreiben`, `Pipelines spatiaux, traitement multi-capteurs, rédaction scientifique`],
+    [`Sentinel-1/2, EnMAP, Hyperspectral`]: [`Sentinel-1/2, EnMAP, Hyperspektral`, `Sentinel-1/2, EnMAP, hyperspectral`],
+    [`Sept 2024 – May 2027`]: [`Sept. 2024 – Mai 2027`, `sept. 2024 – mai 2027`],
+    [`Master's Thesis (ETH & WSL-SLF): Deep learning for polygon-based potential avalanche release area mapping (supervised by Dr. Yves Bühler and Prof. Dr. Konrad Schindler)`]: [
+        `<strong>Masterarbeit (ETH &amp; WSL-SLF):</strong> Deep Learning für polygonbasierte Lawinenanrissgebiete (betreut von Dr. Yves Bühler und Prof. Dr. Konrad Schindler)`,
+        `<strong>Mémoire de master (ETH et WSL-SLF) :</strong> apprentissage profond pour la cartographie par polygones des zones de départ d'avalanches (encadré par Dr Yves Bühler et Prof. Dr Konrad Schindler)`],
+    [`Semester Project 2: Better maps of plant functional traits, towards planttraits.earth v2`]: [
+        `<strong>Semesterarbeit 2:</strong> Bessere Karten funktioneller Pflanzenmerkmale, Richtung planttraits.earth v2`,
+        `<strong>Projet de semestre 2 :</strong> De meilleures cartes des traits fonctionnels des plantes, vers planttraits.earth v2`],
+    [`CGPA 9.33/10.0, ranked 2nd of ~150 students, and named Best Outgoing Student`]: [
+        `<strong>CGPA 9,33/10,0</strong>, Rang 2 von rund 150 Studierenden, ausgezeichnet als bester Absolvent`,
+        `<strong>CGPA 9,33/10,0</strong>, 2e sur environ 150 étudiants, distingué meilleur diplômé`],
+    [`Merit-based scholarship for 3 consecutive years for academic performance`]: [`Leistungsstipendium für 3 aufeinanderfolgende Jahre für herausragende Studienleistungen`, `Bourse au mérite pendant 3 années consécutives pour les résultats académiques`],
+    [`ETH Zurich · WSL-SLF · University of Zurich`]: [`ETH Zürich · WSL-SLF · Universität Zürich`, `ETH Zurich · WSL-SLF · Université de Zurich`],
+    [`MSc Geomatics Engineering, ETH Zurich (GPA 5.33/6.0)`]: [`MSc Geomatik, ETH Zürich (Notenschnitt 5,33/6,0)`, `Master en géomatique, ETH Zurich (moyenne 5,33/6,0)`],
+    [`MSc Thesis with ETH & WSL-SLF: deep learning for avalanche release area mapping`]: [`Masterarbeit an ETH & WSL-SLF: Deep Learning für Lawinenanrissgebiete`, `Mémoire de master ETH et WSL-SLF : apprentissage profond pour les zones de départ d'avalanches`],
+    [`Research Intern, Remote Sensing Laboratories (UZH): ESA BioScale study`]: [`Forschungspraktikant, Remote Sensing Laboratories (UZH): ESA-BioScale-Studie`, `Stagiaire de recherche, Remote Sensing Laboratories (UZH) : étude ESA BioScale`],
+    [`Research Assistant, Space Geodesy: GNSS heavy-rainfall prediction`]: [`Wissenschaftlicher Assistent, Weltraumgeodäsie: Starkregenvorhersage mit GNSS`, `Assistant de recherche, géodésie spatiale : prévision des fortes pluies par GNSS`],
+    [`Fribourg, Switzerland`]: [`Freiburg, Schweiz`, `Fribourg, Suisse`],
+    [`Fribourg, Switzerland · Nov 2026`]: [`Freiburg, Schweiz · Nov. 2026`, `Fribourg, Suisse · nov. 2026`],
+    [`Presented hyperspectral-to-multispectral transfer function results for the ESA BioScale study`]: [`Vortrag zu hyperspektral-zu-multispektralen Transferfunktionen für die ESA-BioScale-Studie`, `Présentation des résultats sur la fonction de transfert hyperspectral vers multispectral pour l'étude ESA BioScale`],
+    [`Presented hyperspectral-to-multispectral transfer function results for the ESA BioScale biodiversity monitoring study, carried out with RSL at the University of Zurich.`]: [`Präsentation von Ergebnissen zur hyperspektral-zu-multispektralen Transferfunktion für die ESA-BioScale-Studie zum Biodiversitätsmonitoring, durchgeführt am RSL der Universität Zürich.`, `Présentation des résultats sur la fonction de transfert hyperspectral vers multispectral pour l'étude de biodiversité ESA BioScale, menée avec le RSL à l'Université de Zurich.`],
+    [`ABOUT & BEYOND THE WORK`]: [`ÜBER MICH & WEITERES`, `À PROPOS ET AU-DELÀ DU TRAVAIL`],
+    [`Why This Field`]: [`Warum dieses Fachgebiet`, `Pourquoi ce domaine`],
+    [`Satellite and terrain datasets already contain much of the information needed to track floods, avalanches, and ecosystem change, but most of it stays locked in formats and scripts only specialists use. I enjoy building clear, reliable Python workflows that turn raw geospatial data into usable maps and risk estimates.`]: [
+        `Satelliten- und Geländedaten enthalten bereits viele der Informationen, die man für Hochwasser, Lawinen und Ökosystemveränderungen braucht, doch meist bleiben sie in Formaten und Skripten für Fachleute stecken. Ich baue gern klare, zuverlässige Python-Workflows, die aus rohen Geodaten nutzbare Karten und Risikoabschätzungen machen.`,
+        `Les données satellitaires et de terrain contiennent déjà une grande part des informations nécessaires pour suivre les inondations, les avalanches et l'évolution des écosystèmes, mais la plupart restent bloquées dans des formats et des scripts réservés aux spécialistes. J'aime construire des chaînes Python claires et fiables qui transforment des données géospatiales brutes en cartes et estimations de risque exploitables.`],
+    [`Current Focus`]: [`Aktueller Fokus`, `Priorités actuelles`],
+    [`My work sits at the intersection of Earth observation, natural hazards, and machine learning. Right now I am building deep learning models for avalanche release area mapping with ETH Zurich and WSL-SLF, and developing cross-sensor regression models for hyperspectral biodiversity monitoring at UZH RSL.`]: [
+        `Meine Arbeit liegt an der Schnittstelle von Erdbeobachtung, Naturgefahren und maschinellem Lernen. Derzeit entwickle ich Deep-Learning-Modelle zur Kartierung von Lawinenanrissgebieten an der ETH Zürich und am WSL-SLF sowie sensorübergreifende Regressionsmodelle für das hyperspektrale Biodiversitätsmonitoring am RSL der UZH.`,
+        `Mon travail se situe à l'intersection de l'observation de la Terre, des risques naturels et de l'apprentissage automatique. Je développe actuellement des modèles d'apprentissage profond pour cartographier les zones de départ d'avalanches avec l'ETH Zurich et le WSL-SLF, ainsi que des modèles de régression multi-capteurs pour le suivi hyperspectral de la biodiversité au RSL de l'UZH.`],
+    [`Short notes on geospatial machine learning, Earth observation pipelines, and what breaks when you scale them, from GNSS time series to radar and hyperspectral imagery.`]: [
+        `Kurze Notizen zu maschinellem Lernen für Geodaten, Erdbeobachtungs-Pipelines und dazu, was beim Skalieren schiefgeht, von GNSS-Zeitreihen bis zu Radar- und Hyperspektralbildern.`,
+        `Courtes notes sur l'apprentissage automatique géospatial, les chaînes de traitement en observation de la Terre et ce qui casse lors du passage à l'échelle, des séries temporelles GNSS à l'imagerie radar et hyperspectrale.`],
+    [`Graduating from ETH Zurich in May 2027. Happy to connect about entry-level roles, 6-month internships in Switzerland, or Earth observation and natural hazards work.`]: [
+        `Abschluss an der ETH Zürich im Mai 2027. Ich freue mich über den Austausch zu Einstiegsstellen, 6-monatigen Praktika in der Schweiz oder Projekten in Erdbeobachtung und Naturgefahren.`,
+        `Diplômé de l'ETH Zurich en mai 2027. Ravi d'échanger au sujet de postes juniors, de stages de 6 mois en Suisse ou de projets en observation de la Terre et risques naturels.`],
+    [`Last updated December 2026 · © 2026 Dev Shree Saini`]: [`Zuletzt aktualisiert: Dezember 2026 · © 2026 Dev Shree Saini`, `Dernière mise à jour : décembre 2026 · © 2026 Dev Shree Saini`],
 };
 
 // Identical in every language: names, tools, paper titles, journals, institutions.
 const I18N_SAME = [
-    `Dev Shree Saini — Portfolio`,
+    `Dev Shree Saini · Portfolio`,
+    `Sentinel-2`, `GeoPandas`, `Rasterio`, `PyTorch, XGBoost, U-Net, LSTM`, `GeoPandas, Rasterio, QGIS, ArcGIS`,
+    `Swiss Geoscience Meeting 2026`,
     `Python`, `PyTorch`, `GNSS`, `ERA5`, `LSTM`, `XGBoost`, `U-Net`, `SAM2`, `SWAT`, `QGIS`, `AHP`,
     `Python, NumPy, Pandas, Git`, `PyTorch, XGBoost, CNNs, LSTMs`, `ERA5, NetCDF, GRIB, GNSS`, `QGIS, ArcGIS, GeoPandas, Rasterio`,
     `Sentinel-1 SAR`, `GBIF / sPlot`, `planttraits.earth`,
